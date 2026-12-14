@@ -9,6 +9,10 @@ import tempfile
 import unittest
 
 TOOL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bootcamp-notebooks.py")
+TYPE_DEMONSTRATION = """class MyClass {
+  def myMethod = ???
+}
+println(new MyClass().getClass)"""
 
 
 def notebook(*cells):
@@ -39,6 +43,50 @@ class NotebookScanTest(unittest.TestCase):
     def test_modules_0_and_1_are_not_read(self):
         p = self.run_tool({"1_intro_to_scala.ipynb": notebook(("code", "???")), "2.1_first_module.ipynb": notebook(("code", "1"))})
         self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+
+    def test_string_literals_and_block_comments_are_not_blanks(self):
+        sources = [
+            'val ADDI = BitPat("b?????????????????000?????0010011")',
+            r'val text = "escaped quote: \" ???"',
+            'val text = """first line\n???\nlast line"""',
+            '/* ??? */ val x = 1',
+        ]
+        for source in sources:
+            with self.subTest(source=source):
+                p = self.run_tool({"2.7_enums_and_bundles.ipynb": notebook(("code", source))})
+                self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+
+    def test_blanks_after_literals_and_inside_interpolations_are_found(self):
+        sources = [
+            'val pattern = BitPat("b???"); val answer = ???',
+            'val url = "https://example.com"; val answer = ???',
+            'val text = """???"""; val answer = ???',
+            '/* ??? */ val answer = ???',
+            'val text = s"answer: ${???}"',
+            'val text = s"""answer: ${???}"""',
+            'val text = s"${val label = "answer"; ???}"',
+            "val quote = '\"'; val answer = ???; val text = \"done\"",
+        ]
+        for source in sources:
+            with self.subTest(source=source):
+                p = self.run_tool({"2.7_enums_and_bundles.ipynb": notebook(("code", source))})
+                self.assertEqual(p.returncode, 1, p.stdout + p.stderr)
+
+    def test_original_type_demonstration_is_exempt(self):
+        p = self.run_tool({"3.6_types.ipynb": notebook(("code", TYPE_DEMONSTRATION))})
+        self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+
+    def test_type_demonstration_exemption_is_narrow(self):
+        cases = [
+            {"3.6_types.ipynb": notebook(("code", TYPE_DEMONSTRATION), ("code", "val answer = ???"))},
+            {"3.6_types.ipynb": notebook(("code", TYPE_DEMONSTRATION + "\nnew MyClass().myMethod"))},
+            {"3.6_types.ipynb": notebook(("code", TYPE_DEMONSTRATION + "\nval answer = ???"))},
+            {"3.5_other.ipynb": notebook(("code", TYPE_DEMONSTRATION))},
+        ]
+        for files in cases:
+            with self.subTest(files=files):
+                p = self.run_tool(files)
+                self.assertEqual(p.returncode, 1, p.stdout + p.stderr)
 
     def test_no_notebook_is_an_error(self):
         self.assertEqual(self.run_tool({}).returncode, 3)

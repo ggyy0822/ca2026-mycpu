@@ -7,8 +7,9 @@ Usage: scripts/bootcamp-notebooks.py <chisel-bootcamp clone>
 An exercise of the notebooks is a code cell with `???` in it (Module 5's exercises of
 riscv/src are checked by `make check-bootcamp` itself; this covers the notebooks, among them the
 blanks of notebooks 5.1 and 5.9, which live only there). The cells are read as JSON, never run. A `???` in a
-comment, or in a Markdown cell (the Solution accordion), is not a blank. The exit status is 1
-when a cell is blank, 0 when none is.
+comment, ordinary string literal, or Markdown cell (the Solution accordion) is not a blank.
+The original, uncalled MyClass method in the types demonstration is also exempt. The exit
+status is 1 when a cell is blank, 0 when none is.
 
 The check proves that the cells were edited in the clone, not that the answers are right: the
 notebooks' own `simulate` and `expect` cells say that, when you run them.
@@ -21,14 +22,24 @@ import re
 import sys
 
 NOTEBOOK = re.compile(r"^[2-5]\.[0-9]+.*\.ipynb$")
+NON_CODE = re.compile(
+    r'//[^\n]*|/\*.*?\*/|'
+    r"'(?:\\.|[^'\\\n])'|"
+    r'(?P<interpolator>[A-Za-z_$][\w$]*)?(?:""".*?"""|"(?:\\.|[^"\\\n])*")',
+    re.DOTALL,
+)
+TYPE_DEMONSTRATION = """class MyClass {
+  def myMethod = ???
+}
+println(new MyClass().getClass)"""
 
 
-def code_without_comments(source):
-    lines = []
-    for line in source.splitlines():
-        line = re.sub(r"//.*$", "", line)
-        lines.append(line)
-    return "\n".join(lines)
+def code_without_literals_and_comments(source):
+    # Interpolation expressions may contain nested strings. Keep the whole cell visible to
+    # the check in that case, rather than masking executable ${...} with a string regex.
+    if any(token["interpolator"] for token in NON_CODE.finditer(source)):
+        return source
+    return NON_CODE.sub(" ", source)
 
 
 def blanks(path):
@@ -41,7 +52,10 @@ def blanks(path):
         source = cell.get("source", "")
         if isinstance(source, list):
             source = "".join(source)
-        if "???" in code_without_comments(source):
+        # Match the entire original example, not its cell number or just the method name.
+        if os.path.basename(path) == "3.6_types.ipynb" and source.strip() == TYPE_DEMONSTRATION:
+            continue
+        if "???" in code_without_literals_and_comments(source):
             found.append(index)
     return found
 
