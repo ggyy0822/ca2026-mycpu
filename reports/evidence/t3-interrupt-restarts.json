@@ -1,0 +1,95 @@
+[
+  {
+    "trap": {
+      "cycle": 558,
+      "cause": 2147483655,
+      "pc": 2147484236,
+      "crossing": {
+        "cycle": 558,
+        "mtime": 558,
+        "mtimecmp": 558,
+        "pc": 2147484236
+      },
+      "division": {
+        "start": 538,
+        "pc": 2147484236,
+        "a": 1772930244,
+        "b": 5,
+        "end": 558,
+        "kind": "interrupted",
+        "lost": 20
+      }
+    },
+    "restart": {
+      "start": 627,
+      "pc": 2147484236,
+      "a": 1772930244,
+      "b": 5,
+      "end": 661,
+      "kind": "complete",
+      "lost": 34
+    }
+  },
+  {
+    "trap": {
+      "cycle": 1100,
+      "cause": 2147483655,
+      "pc": 2147484236,
+      "crossing": {
+        "cycle": 1100,
+        "mtime": 1100,
+        "mtimecmp": 1100,
+        "pc": 2147484236
+      },
+      "division": {
+        "start": 1077,
+        "pc": 2147484236,
+        "a": 2684337210,
+        "b": 27,
+        "end": 1100,
+        "kind": "interrupted",
+        "lost": 23
+      }
+    },
+    "restart": {
+      "start": 1169,
+      "pc": 2147484236,
+      "a": 2684337210,
+      "b": 27,
+      "end": 1203,
+      "kind": "complete",
+      "lost": 34
+    }
+  },
+  {
+    "trap": {
+      "cycle": 1642,
+      "cause": 2147483655,
+      "pc": 2147484236,
+      "crossing": {
+        "cycle": 1642,
+        "mtime": 1642,
+        "mtimecmp": 1642,
+        "pc": 2147484236
+      },
+      "division": {
+        "start": 1619,
+        "pc": 2147484236,
+        "a": 1680572000,
+        "b": 1,
+        "end": 1642,
+        "kind": "interrupted",
+        "lost": 23
+      }
+    },
+    "restart": {
+      "start": 1711,
+      "pc": 2147484236,
+      "a": 1680572000,
+      "b": 1,
+      "end": 1745,
+      "kind": "complete",
+      "lost": 34
+    }
+  }
+]

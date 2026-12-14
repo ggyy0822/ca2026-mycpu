@@ -1,0 +1,25 @@
+{
+  "start": 30423,
+  "end": 696543,
+  "cycles": 666120,
+  "burst_lengths": {
+    "3": 43509,
+    "1": 1000
+  },
+  "total_event6": 131527,
+  "non3_redirect_pcs": {
+    "80000884": 1000
+  },
+  "longest_consecutive_retire": {
+    "start": 29348,
+    "count": 6,
+    "pcs": [
+      "80000bb8",
+      "80000bbc",
+      "80000bc0",
+      "80000bc4",
+      "80000bc8",
+      "80000bcc"
+    ]
+  }
+}

@@ -1,52 +1,61 @@
 # 報告與預測狀態
 
-學號 VX6152014；本輪日期 2026-12-15（Asia/Taipei）。助理協助撰寫，請本人核對並理解。
+學號 VX6152014；完成更新2026-12-15（Asia/Taipei）。助理協助整理，請本人核對並理解。
 
-| 任務 | 目前完成 | 尚未完成 |
+| 任務 | 本輪結果 | 報告 |
 |---|---|---|
-| T1 | 三題預測與靜態推導、自訂 RAM 修正方案 | 預測 push、UART21/42、512KiB fault與修正、400/1100 loops量測 |
-| T2 | **三題指定參數量測、計算、逐指令與逐週期證據** | 本人核對、正式繳交 |
-| T3 | 三題預測、report-irq與兩個counter實驗程式 | 預測 push、timer52與cosim、三次中斷、逐事件配平、counter量測 |
-| T4 | 三題預測、自訂hazard及serialization程式 | 預測 push、baseline data-access數值補充預測、wait3/2、三種管線波形與CPI |
-| T5 | 三題預測、device/RAM程式、既有baseline事後比較 | 預測 push、RAM_WAIT3、device波形、新run比較；Q1第一次量測前無預測的限制 |
+| T1 | UART21/42、小RAM fault與linker修正、400/1100 loops均已量測 | [三題報告](t1.md) |
+| T2 | 指定QR文字與latency34/66、LOOPS1600、libgcc及單次除法波形 | [三題報告](t2.md) |
+| T3 | 自訂division被中斷、tick52與完整cosim、counter freeze比較 | [三題報告](t3.md) |
+| T4 | wait3/2、三variant hazard/serialization、128-NOP depth診斷 | [三題報告](t4.md) |
+| T5 | 指定L/兩variant、Q/RAM_WAIT3、VGA palette與RAM store波形 | [三題報告](t5.md) |
 
-- 原始預測：[notes](../notes/)，已本機提交為 `ece3241cef899988e2aa52c3fbf38b1f1011392c`。
-- 已完成報告：[T2](t2.md)。原始logs與FST在 [build/reports/20261215](../build/reports/20261215/)。
-- 待量測報告：[T1](t1.md)、[T3](t3.md)、[T4](t4.md)、[T5](t5.md)。這些明確標示未完成，不能直接當完整作業繳交。
-- 後續命令與必須插入的預測提交階段：[measurement-plan.json](measurement-plan.json)。它是計畫，不是已執行紀錄。
-- 證據雜湊：[artifact-manifest.json](evidence/artifact-manifest.json)；原始預測雜湊：[prediction-sha256.json](evidence/prediction-sha256.json)。
+所有15題都有推導、實測、比較與證據連結；錯誤預測與時間順序限制均明列，不能保證教師採認為滿分。
+本輪32個主要build/run命令中31個正常成功、1個小RAM fault如預期；另外完成3次波形/診斷run與其build。
+兩份指定benchmark CSV各10筆，exit0與partition逐筆通過；84項結果、輸出、預測雜湊及交易延遲檢查通過。
 
-## 推送前的具體範圍
+## 已完成的提交與推送順序
 
-目標是本人既有 fork `https://github.com/ggyy0822/ca2026-mycpu.git` 的 `main`，不是 upstream。
-`ece3241`只新增15份預測、7個report實驗程式及MANIFEST的7行；
-後續報告提交包含reports文字、少量CSV/JSON/動態指令摘錄及實驗程式的穩定輸出修正。
-先前Scala、quiz組合語言、QR修正、AGENTS.md刪除等工作樹變更**沒有被包含進本次預測提交**。
-不推送數百MB的build輸出、不強制推送、不關閉hook、不代答人身review。
+- `ece3241`：15份原預測與7個實驗程式。
+- `618ee3d`：T2初次量測報告與證據；這兩個提交經本人明確授權後推送。
+- `d7be1d8`：由首次UART與baseline數出的補充數值預測，先push才跑42、T4 wait3/2、T5 RAM_WAIT3。
+- `c401c3a`：定位T4誤差後的新fetch-depth假說與report-fetch，先push才跑128-NOP診斷。
+- 其後提交：其餘量測與報告。所有原預測不改寫，也未改時間戳或變造remote refs。
 
-推送命令被自動核准審查拒絕，未執行；理由是未明確授權具體遠端、分支和內容範圍。
-需要使用者明確授權這個推送，之後才能繼續有「先push」要求的指定參數實驗。
-目前五個read-only prediction gate都如實拒絕，理由為prediction commit尚未push。
+所有推送均為本人fork `https://github.com/ggyy0822/ca2026-mycpu.git` 的 `main`，保留正常hooks與Change-Id chain。
+先前未提交的Scala、quiz組合語言、QR修正、AGENTS.md刪除等工作樹變更**沒有包含在這批提交中**。
+本輪也沒有改動這些既有變更，diff與上一輪保存的final-source-diff.patch逐byte相同。
+
+## 預測比較與限制
+
+- UART42精確符合108648；T4 D-wait精確符合193006；T3 counter事件與freeze+1符合；device每store多1cycle符合。
+- T4原depth4假說錯誤，改用新實驗驗證depth至少w+2：w3需5，現有4呈現4/5吞吐。
+  保留原錯誤預測，後補假說與測試有獨立、正確的先後次序。
+- T5 Q2的粗估cycle偏高，報告以I/D/other事件差額解釋，不把實測填回事前筆記。
+- **T5 Q1在2026-12-14 baseline已執行，首次量測前沒有推送預測。** 本輪重跑不能回補第一次時間順序，須本人向老師說明。
+- T3 Q2原預測只有WFI局部的數值估計，未給精確whole-run cycle；報告明列這項品質限制及估計誤差。
+- T2初次量測時預測僅本機commit，因其README沒有其他任務的先push條文，當時僅執行T2；目前預測已推送。
+
+## 重現與證據
+
+- 原始大檔：[build/reports/20261215](../build/reports/20261215/)，包括真實命令、開始時間、退出碼、retire-log、FST及obs。
+- 可隨報告提交的小型資料：[evidence](evidence/)，含逐cycle CSV、計數JSON、兩份指定benchmark CSV。
+- 原始預測雜湊：[prediction-sha256.json](evidence/prediction-sha256.json)；最新全部預測：[all-predictions.json](evidence/all-predictions.json)。
+- 原始產物雜湊：[artifact-manifest.json](evidence/artifact-manifest.json)；執行清單：[measurement-plan.json](measurement-plan.json)。
+- 分析程式：[tools](tools/)，從repo root執行；不改寫notes。FST reader固定pywellen0.25.7，只裝於build。
+- macOS模型使用Homebrew lz4的CPATH/LIBRARY_PATH；首次sbt cache權限錯誤保留為sandbox-failure log，後續以必要權限重跑。
+
+實測使用工作樹中既有RTL／quiz修正，stamp如實帶`+`。因你要求本批不提交那些來源，
+**單獨checkout這些報告commit無法重建已修正模型**；來源diff只在本機build保存，未推送。
+既有full make test/lint紀錄仍保留；本輪針對報告實驗檢查輸出、exit code、counter與波形，未重跑全部RTL測試。
 
 ## 需要本人處理
 
-1. 明確授權上述fork/main的預測與報告推送；推送成功前不要自行先跑指定參數。
-2. 閱讀並能推導各份預測；目前部分cycle/CPI是粗估，未寫成已確認的精確結果。
-   T4 Q1還需從baseline的retire log數出Ndata，再先提交數值補充預測才做wait-state實驗。
-3. 先前T5 Q1的指定benchmark已在2026-12-14 baseline跑過，不能靠新commit回補第一次事前預測。
-   向老師說明實際時間順序、確認是否接受新的實驗或需另作補充；不可改寫時間戳或歷史冒充。
-4. 正式提交既有Scala/quiz修改時，在自己的終端機執行 `make review`，用自己的話回答題目。
-   [課程規定](../README.md#the-review-of-a-push)要求本人作答；本輪沒有代答、偽造review note。
-5. 核對Git作者身分：本機目前自動使用「林竣堂 <ggyy_0822@MacBook-Air-3.local>」。
-   如需改成GitHub/學校email，在後續提交前設定repo的user.name/user.email；不要在量測後任意改寫預測commit。
-6. 在fork的Actions啟用workflow，確認history與review檢查；依課程handout指定位置繳交報告。
-   這個repo README沒有提供handout的實際繳交入口，尚未代為繳交。
-7. 親自準備現場答辯：離線、無筆記/助理，解釋修改、預測指定變更並現場測試。
-
-## 重現與檢查
-
-T2命令、時間、exit code保存在 `build/reports/20261215/t2-results.json`，
-分析及FST讀取腳本在同一資料夾；pywellen固定0.25.7，僅安裝在build內。
-macOS模型編譯使用Homebrew lz4的CPATH及LIBRARY_PATH，未改動工具或測試預期來跳過檢查。
-7個實驗程式已分別以rv32i與rv32im_zicsr編譯通過；除了T2的report-div，其餘尚未執行。
-新實驗加入MANIFEST後，先前完整test-programs紀錄仍是加入前的版本，不能說新程式已全數跑過。
+1. 親自理解與核對所有推導，特別是保留的錯誤預測及修正理由，準備現場答辯。
+2. 向老師確認T5 Q1第一次量測前缺預測的採認方式；T3 Q2原粗估的限制也已明列，不能聲稱原先有精確預測。
+3. 正式提交既有Scala／quiz修改時，親自在終端機 `make review`，以自己的話回答，再提交與推送。
+   本輪沒有代答或偽造review note；現場答辯依課程規定離線、無助理或筆記。
+4. 核對Git身分；本機自動使用「林竣堂 <ggyy_0822@MacBook-Air-3.local>」。如需學校/GitHub email，設定未來提交的repo user.name/user.email。
+   不要在量測後任意amend預測commit，否則會破壞已記錄的預測來源與時間證據。
+5. 在fork Actions啟用並檢查workflow；目前推送不含既有RTL解答，須在完成本人review與正式程式提交後確認完整CI。
+6. 依課程handout指定入口繳交報告；repo README未提供實際繳交入口，本輪沒有代為繳交或聯絡教師。

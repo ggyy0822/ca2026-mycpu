@@ -1,0 +1,98 @@
+{
+  "t4-default-dhr": [
+    {
+      "start": 16598,
+      "loads": 58000,
+      "stores": 38503,
+      "instret": 243041,
+      "redirects": 43509,
+      "end": 358185,
+      "cycles": 341587,
+      "Ndata": 96503
+    }
+  ],
+  "t5-q1-Forward": [
+    {
+      "start": 12163,
+      "loads": 96262,
+      "stores": 33820,
+      "instret": 630138,
+      "redirects": 83410,
+      "end": 1158155,
+      "cycles": 1145992,
+      "Ndata": 130082
+    },
+    {
+      "start": 1203061,
+      "loads": 98639,
+      "stores": 35040,
+      "instret": 637732,
+      "redirects": 83770,
+      "end": 2361589,
+      "cycles": 1158528,
+      "Ndata": 133679
+    },
+    {
+      "start": 2406495,
+      "loads": 127552,
+      "stores": 44420,
+      "instret": 825502,
+      "redirects": 108706,
+      "end": 3920163,
+      "cycles": 1513668,
+      "Ndata": 171972
+    },
+    {
+      "start": 3974267,
+      "loads": 156938,
+      "stores": 53917,
+      "instret": 1023214,
+      "redirects": 134044,
+      "end": 5856387,
+      "cycles": 1882120,
+      "Ndata": 210855
+    }
+  ],
+  "t5-q1-EarlyBranch": [
+    {
+      "start": 10890,
+      "loads": 96262,
+      "stores": 33820,
+      "instret": 630138,
+      "redirects": 83410,
+      "end": 1128723,
+      "cycles": 1117833,
+      "Ndata": 130082
+    },
+    {
+      "start": 1167380,
+      "loads": 98639,
+      "stores": 35040,
+      "instret": 637732,
+      "redirects": 83770,
+      "end": 2297520,
+      "cycles": 1130140,
+      "Ndata": 133679
+    },
+    {
+      "start": 2336177,
+      "loads": 127552,
+      "stores": 44420,
+      "instret": 825502,
+      "redirects": 108706,
+      "end": 3815131,
+      "cycles": 1478954,
+      "Ndata": 171972
+    },
+    {
+      "start": 3861458,
+      "loads": 156938,
+      "stores": 53917,
+      "instret": 1023214,
+      "redirects": 134044,
+      "end": 5703836,
+      "cycles": 1842378,
+      "Ndata": 210855
+    }
+  ]
+}
