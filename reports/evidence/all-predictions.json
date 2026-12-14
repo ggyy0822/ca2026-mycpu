@@ -1,0 +1,97 @@
+[
+  {
+    "path": "notes/t1-q1-divider42.md",
+    "commit": "d7be1d8ed256cf78a0e61847c8dbd4efeecbb61d",
+    "sha256": "2f3a5b3059e635077286d0b5304ffb417eaaba231a80340397c011e2d2d15e2c"
+  },
+  {
+    "path": "notes/t1-q1.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "66684602f7f7bb9df56f2da90a8d62306d2cf491cfc475b9f26acb7a0d43cf6a"
+  },
+  {
+    "path": "notes/t1-q2.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "eab049d7f69ac4b790981b24bdeab26d70261e64eda975d881375e9e471f0867"
+  },
+  {
+    "path": "notes/t1-q3.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "f1e7aa8336c0c8f6e69943327949389e011c0e1b5774ac6dfe59722c0c7e0726"
+  },
+  {
+    "path": "notes/t2-q1.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "ff27ddb3abf4354a366054b581181f12553eaeab42b3f534c708fc0d15413fb1"
+  },
+  {
+    "path": "notes/t2-q2.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "beafffc3e410fc1e6fcbafae463a9485919ecb19dc99a2991a2248b354001bda"
+  },
+  {
+    "path": "notes/t2-q3.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "e5201803309de48c3e57efda8366543684ac71a078217908f633174551f462e3"
+  },
+  {
+    "path": "notes/t3-q1.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "07b2c2084929ff2376dd428963e64b2ab91acb730cd1273061f5e25c52192233"
+  },
+  {
+    "path": "notes/t3-q2.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "1d7818ff588cfd0035e41108bf60f82159a780f9c26a846dee7a2cd24fb1693e"
+  },
+  {
+    "path": "notes/t3-q3.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "ad67d59bbe5daeaf03afa12333fe6a064e20cc177b451f6fbc6007b4d7d4b4c4"
+  },
+  {
+    "path": "notes/t4-q1-depth.md",
+    "commit": "c401c3a0c825049e6ae347943e412e9e36d536e7",
+    "sha256": "6eef6dbd91d4499426da5eb64000fc6f4c96871b0f9251f44477eca209bfeb44"
+  },
+  {
+    "path": "notes/t4-q1-numeric.md",
+    "commit": "d7be1d8ed256cf78a0e61847c8dbd4efeecbb61d",
+    "sha256": "2425fe418b5f982bdd4dadbd5f5820f51ee3da840b2951ea098ba7b371a04f74"
+  },
+  {
+    "path": "notes/t4-q1.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "65cda182489c6369098241859c39a7740a51d4f951ef8221d533d052596579bb"
+  },
+  {
+    "path": "notes/t4-q2.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "05e27c2be7bde7044764b855a7a0653bd106b87075a4690d5b7c8fa5b86391c2"
+  },
+  {
+    "path": "notes/t4-q3.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "d71f0ec29adf2e8944cb971f8c75a361f9b742fb108b13b267ed111af8fb423d"
+  },
+  {
+    "path": "notes/t5-q1.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "cb51d7a7b8bd5f79423ade15c7e8e1f61754fedfea8bdc2745703b58f51ed5c9"
+  },
+  {
+    "path": "notes/t5-q2-numeric.md",
+    "commit": "d7be1d8ed256cf78a0e61847c8dbd4efeecbb61d",
+    "sha256": "5a54f6b05a28ccbf693c06bbb5432a84a2abe67d5b397e6176aad8cbb8c8f4a1"
+  },
+  {
+    "path": "notes/t5-q2.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "2459d0e822e62afa20acb318520f059c8bd92b6bc2a2058cd4f155cb63ebba6b"
+  },
+  {
+    "path": "notes/t5-q3.md",
+    "commit": "ece3241cef899988e2aa52c3fbf38b1f1011392c",
+    "sha256": "5277e0888a84e10cc061d992e265c641d44721e9337d4d2498a59265a7f69547"
+  }
+]

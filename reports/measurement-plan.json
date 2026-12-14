@@ -1,5 +1,5 @@
 {
-  "precondition": "git push origin main 成功；確認所有12份T1/T3/T4/T5 notes prediction()皆已pushed。不得變造remote refs、關閉hooks、跳過make gate或直接跑Vsim繞過。",
+  "precondition": "已於本輪確認原預測與必要補充預測在相關實驗前推送；gate及正常hooks保留。",
   "experiments": [
     {
       "name": "t1-q1-build",
@@ -13,7 +13,9 @@
         "CONSOLE_UART=1"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q1-build.log"
     },
     {
       "name": "t1-q1-divider21",
@@ -27,7 +29,9 @@
         "UART_DIVIDER=21"
       ],
       "comment": "取得結果後先另寫divider42的數值預測、commit/push，再做42；此計畫不包含提前執行42。",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q1-divider21.log"
     },
     {
       "name": "t1-q2-small-ram",
@@ -41,7 +45,9 @@
         "RAM_BYTES=524288"
       ],
       "comment": "預期Vsim exit69、outer make exit2；必須驗證BadAddress及PC，不能只把任意失敗視為成功。",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 2,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q2-small-ram.log"
     },
     {
       "name": "t1-q3-build400",
@@ -55,7 +61,9 @@
         "LOOPS=400"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q3-build400.log"
     },
     {
       "name": "t1-q3-loops400",
@@ -68,7 +76,9 @@
         "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q3-loops400.retire"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q3-loops400.log"
     },
     {
       "name": "t1-q3-build1100",
@@ -82,7 +92,9 @@
         "LOOPS=1100"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q3-build1100.log"
     },
     {
       "name": "t1-q3-loops1100",
@@ -95,7 +107,9 @@
         "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q3-loops1100.retire"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q3-loops1100.log"
     },
     {
       "name": "t3-report-irq",
@@ -108,7 +122,9 @@
         "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-irq.retire"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-irq.log"
     },
     {
       "name": "t3-report-count",
@@ -121,7 +137,9 @@
         "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-count.retire"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-count.log"
     },
     {
       "name": "t3-report-count-late",
@@ -134,7 +152,9 @@
         "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-count-late.retire"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-count-late.log"
     },
     {
       "name": "t3-irqtrap",
@@ -147,7 +167,9 @@
         "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-irqtrap.retire"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-irqtrap.log"
     },
     {
       "name": "t3-perf",
@@ -160,7 +182,9 @@
         "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-perf.retire"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-perf.log"
     },
     {
       "name": "t3-tick52-irqtrap",
@@ -174,7 +198,9 @@
         "TICK_DIVISOR=52"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-tick52-irqtrap.log"
     },
     {
       "name": "t3-tick52-perf",
@@ -188,7 +214,9 @@
         "TICK_DIVISOR=52"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-tick52-perf.log"
     },
     {
       "name": "t3-tick52-cosim",
@@ -200,7 +228,9 @@
         "TICK_DIVISOR=52"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-tick52-cosim.log"
     },
     {
       "name": "t4-default-dhr",
@@ -214,7 +244,9 @@
         "VARIANT=Forward"
       ],
       "comment": "先從baseline log計算hpm region的Ndata，數值補充預測另commit/push後才做wait3。",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-default-dhr.log"
     },
     {
       "name": "t4-wait3-bench",
@@ -230,7 +262,9 @@
         "BENCH_OUT=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-q1.csv"
       ],
       "comment": "在Ndata與hpm6數值預測補充push後才執行。",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-wait3-bench.log"
     },
     {
       "name": "t4-Stall-report-hazard",
@@ -244,7 +278,9 @@
         "VARIANT=Stall"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Stall-report-hazard.log"
     },
     {
       "name": "t4-Stall-report-serial",
@@ -258,7 +294,9 @@
         "VARIANT=Stall"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Stall-report-serial.log"
     },
     {
       "name": "t4-Forward-report-hazard",
@@ -272,7 +310,9 @@
         "VARIANT=Forward"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Forward-report-hazard.log"
     },
     {
       "name": "t4-Forward-report-serial",
@@ -286,7 +326,9 @@
         "VARIANT=Forward"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Forward-report-serial.log"
     },
     {
       "name": "t4-EarlyBranch-report-hazard",
@@ -300,7 +342,9 @@
         "VARIANT=EarlyBranch"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-EarlyBranch-report-hazard.log"
     },
     {
       "name": "t4-EarlyBranch-report-serial",
@@ -314,7 +358,9 @@
         "VARIANT=EarlyBranch"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-EarlyBranch-report-serial.log"
     },
     {
       "name": "t5-q1-Forward",
@@ -328,7 +374,9 @@
         "VARIANT=Forward"
       ],
       "comment": "這是重新量測；既有baseline已看過，不能補救第一次量測前缺預測。",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q1-Forward.log"
     },
     {
       "name": "t5-q1-EarlyBranch",
@@ -342,7 +390,9 @@
         "VARIANT=EarlyBranch"
       ],
       "comment": "這是重新量測；既有baseline已看過，不能補救第一次量測前缺預測。",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q1-EarlyBranch.log"
     },
     {
       "name": "t5-q2-wait3-bench",
@@ -357,7 +407,9 @@
         "BENCH_OUT=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q2.csv"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q2-wait3-bench.log"
     },
     {
       "name": "t5-q3-device",
@@ -371,7 +423,9 @@
         "VARIANT=Forward"
       ],
       "comment": "",
-      "status": "WAITING_FOR_PREDICTION_PUSH"
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q3-device.log"
     }
   ],
   "followup": [
@@ -382,5 +436,6 @@
     "T4 Q2/Q3：自訂loop取同一label的waveform，扣除loop control及marker開銷。",
     "T5 Q2/Q3：取AR/R及AW/W/B波形，逐cycle列VALID/READY。",
     "全部：實測寫reports不改notes，在後續commit中保留比較；需要人親答的review不代答。"
-  ]
+  ],
+  "followup_status": "原followup所列量測與分析均已完成，結果見t1.md、t3.md、t4.md、t5.md；本人review/答辯/繳交仍需本人處理。"
 }

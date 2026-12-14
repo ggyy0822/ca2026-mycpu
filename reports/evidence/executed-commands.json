@@ -1,0 +1,567 @@
+[
+  {
+    "name": "t1-q1-build",
+    "command": [
+      "make",
+      "-C",
+      "software",
+      "strings",
+      "ARCH=rv32i",
+      "BUILD=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/uart",
+      "CONSOLE_UART=1"
+    ],
+    "exit_code": 0,
+    "seconds": 0.09,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q1-build.log"
+  },
+  {
+    "name": "t1-q1-divider21",
+    "command": [
+      "make",
+      "-C",
+      "1-single-cycle",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/uart/sw/mycpu/rv32i/strings.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q1-divider21.retire",
+      "UART_DIVIDER=21"
+    ],
+    "exit_code": 0,
+    "seconds": 10.35,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q1-divider21.log"
+  },
+  {
+    "name": "t1-q2-small-ram",
+    "command": [
+      "make",
+      "-C",
+      "1-single-cycle",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/sw/mycpu/rv32i/quicksort.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q2-small-ram.retire",
+      "RAM_BYTES=524288"
+    ],
+    "exit_code": 2,
+    "seconds": 9.68,
+    "verdict": "EXPECTED_HALT_CONFIRMED",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q2-small-ram.log"
+  },
+  {
+    "name": "t1-q3-build400",
+    "command": [
+      "make",
+      "-C",
+      "software",
+      "dhrystone",
+      "ARCH=rv32i",
+      "BUILD=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/loops400",
+      "LOOPS=400"
+    ],
+    "exit_code": 0,
+    "seconds": 0.58,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q3-build400.log"
+  },
+  {
+    "name": "t1-q3-loops400",
+    "command": [
+      "make",
+      "-C",
+      "1-single-cycle",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/loops400/sw/mycpu/rv32i/dhrystone.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q3-loops400.retire"
+    ],
+    "exit_code": 0,
+    "seconds": 9.62,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q3-loops400.log"
+  },
+  {
+    "name": "t1-q3-build1100",
+    "command": [
+      "make",
+      "-C",
+      "software",
+      "dhrystone",
+      "ARCH=rv32i",
+      "BUILD=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/loops1100",
+      "LOOPS=1100"
+    ],
+    "exit_code": 0,
+    "seconds": 0.45,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q3-build1100.log"
+  },
+  {
+    "name": "t1-q3-loops1100",
+    "command": [
+      "make",
+      "-C",
+      "1-single-cycle",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/loops1100/sw/mycpu/rv32i/dhrystone.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q3-loops1100.retire"
+    ],
+    "exit_code": 0,
+    "seconds": 0.7,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q3-loops1100.log"
+  },
+  {
+    "name": "t3-report-irq",
+    "command": [
+      "make",
+      "-C",
+      "3-csr-trap",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/sw/mycpu/rv32im_zicsr/report-irq.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-irq.retire +trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-irq.fst +obs-trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-irq.obs +obs-task=T3 +obs-variant=single-cycle"
+    ],
+    "exit_code": 0,
+    "seconds": 0.68,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-irq.log"
+  },
+  {
+    "name": "t3-report-count",
+    "command": [
+      "make",
+      "-C",
+      "3-csr-trap",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/sw/mycpu/rv32im_zicsr/report-count.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-count.retire"
+    ],
+    "exit_code": 0,
+    "seconds": 0.33,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-count.log"
+  },
+  {
+    "name": "t3-report-count-late",
+    "command": [
+      "make",
+      "-C",
+      "3-csr-trap",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/sw/mycpu/rv32im_zicsr/report-count-late.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-count-late.retire"
+    ],
+    "exit_code": 0,
+    "seconds": 0.33,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-report-count-late.log"
+  },
+  {
+    "name": "t3-irqtrap",
+    "command": [
+      "make",
+      "-C",
+      "3-csr-trap",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/irqtrap.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-irqtrap.retire"
+    ],
+    "exit_code": 0,
+    "seconds": 0.35,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-irqtrap.log"
+  },
+  {
+    "name": "t3-perf",
+    "command": [
+      "make",
+      "-C",
+      "3-csr-trap",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/perf.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-perf.retire"
+    ],
+    "exit_code": 0,
+    "seconds": 0.33,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-perf.log"
+  },
+  {
+    "name": "t3-tick52-irqtrap",
+    "command": [
+      "make",
+      "-C",
+      "3-csr-trap",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/irqtrap.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-tick52-irqtrap.retire",
+      "TICK_DIVISOR=52"
+    ],
+    "exit_code": 0,
+    "seconds": 11.2,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-tick52-irqtrap.log"
+  },
+  {
+    "name": "t3-tick52-perf",
+    "command": [
+      "make",
+      "-C",
+      "3-csr-trap",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/perf.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-tick52-perf.retire",
+      "TICK_DIVISOR=52"
+    ],
+    "exit_code": 0,
+    "seconds": 0.38,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-tick52-perf.log"
+  },
+  {
+    "name": "t3-tick52-cosim",
+    "command": [
+      "make",
+      "-C",
+      "3-csr-trap",
+      "cosim-programs",
+      "TICK_DIVISOR=52"
+    ],
+    "exit_code": 0,
+    "seconds": 51.84,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t3-tick52-cosim.log"
+  },
+  {
+    "name": "t4-default-dhr",
+    "command": [
+      "make",
+      "-C",
+      "4-pipeline",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/dhrystone.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-default-dhr.retire",
+      "VARIANT=Forward"
+    ],
+    "exit_code": 0,
+    "seconds": 0.73,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-default-dhr.log"
+  },
+  {
+    "name": "t4-Stall-report-hazard",
+    "command": [
+      "make",
+      "-C",
+      "4-pipeline",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/sw/mycpu/rv32im_zicsr/report-hazard.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Stall-report-hazard.retire +trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Stall-report-hazard.fst +obs-trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Stall-report-hazard.obs +obs-task=T4 +obs-variant=Stall",
+      "VARIANT=Stall"
+    ],
+    "exit_code": 0,
+    "seconds": 0.4,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Stall-report-hazard.log"
+  },
+  {
+    "name": "t4-Stall-report-serial",
+    "command": [
+      "make",
+      "-C",
+      "4-pipeline",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/sw/mycpu/rv32im_zicsr/report-serial.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Stall-report-serial.retire +trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Stall-report-serial.fst +obs-trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Stall-report-serial.obs +obs-task=T4 +obs-variant=Stall",
+      "VARIANT=Stall"
+    ],
+    "exit_code": 0,
+    "seconds": 0.4,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Stall-report-serial.log"
+  },
+  {
+    "name": "t4-Forward-report-hazard",
+    "command": [
+      "make",
+      "-C",
+      "4-pipeline",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/sw/mycpu/rv32im_zicsr/report-hazard.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Forward-report-hazard.retire +trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Forward-report-hazard.fst +obs-trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Forward-report-hazard.obs +obs-task=T4 +obs-variant=Forward",
+      "VARIANT=Forward"
+    ],
+    "exit_code": 0,
+    "seconds": 0.38,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Forward-report-hazard.log"
+  },
+  {
+    "name": "t4-Forward-report-serial",
+    "command": [
+      "make",
+      "-C",
+      "4-pipeline",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/sw/mycpu/rv32im_zicsr/report-serial.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Forward-report-serial.retire +trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Forward-report-serial.fst +obs-trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Forward-report-serial.obs +obs-task=T4 +obs-variant=Forward",
+      "VARIANT=Forward"
+    ],
+    "exit_code": 0,
+    "seconds": 0.38,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-Forward-report-serial.log"
+  },
+  {
+    "name": "t4-EarlyBranch-report-hazard",
+    "command": [
+      "make",
+      "-C",
+      "4-pipeline",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/sw/mycpu/rv32im_zicsr/report-hazard.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-EarlyBranch-report-hazard.retire +trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-EarlyBranch-report-hazard.fst +obs-trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-EarlyBranch-report-hazard.obs +obs-task=T4 +obs-variant=EarlyBranch",
+      "VARIANT=EarlyBranch"
+    ],
+    "exit_code": 0,
+    "seconds": 0.38,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-EarlyBranch-report-hazard.log"
+  },
+  {
+    "name": "t4-EarlyBranch-report-serial",
+    "command": [
+      "make",
+      "-C",
+      "4-pipeline",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/sw/mycpu/rv32im_zicsr/report-serial.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-EarlyBranch-report-serial.retire +trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-EarlyBranch-report-serial.fst +obs-trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-EarlyBranch-report-serial.obs +obs-task=T4 +obs-variant=EarlyBranch",
+      "VARIANT=EarlyBranch"
+    ],
+    "exit_code": 0,
+    "seconds": 0.38,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-EarlyBranch-report-serial.log"
+  },
+  {
+    "name": "t5-q1-Forward",
+    "command": [
+      "make",
+      "-C",
+      "5-soc",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/qrcode.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q1-Forward.retire",
+      "VARIANT=Forward"
+    ],
+    "exit_code": 0,
+    "seconds": 5.16,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q1-Forward.log"
+  },
+  {
+    "name": "t5-q1-EarlyBranch",
+    "command": [
+      "make",
+      "-C",
+      "5-soc",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/qrcode.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q1-EarlyBranch.retire",
+      "VARIANT=EarlyBranch"
+    ],
+    "exit_code": 0,
+    "seconds": 5.18,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q1-EarlyBranch.log"
+  },
+  {
+    "name": "t5-q3-device",
+    "command": [
+      "make",
+      "-C",
+      "5-soc",
+      "sim",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/sw/mycpu/rv32im_zicsr/report-device.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q3-device.retire +trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q3-device.fst +obs-trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q3-device.obs +obs-task=T5 +obs-variant=Forward",
+      "VARIANT=Forward"
+    ],
+    "exit_code": 0,
+    "seconds": 0.55,
+    "verdict": "PASS",
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q3-device.log"
+  },
+  {
+    "name": "t1-q1-divider42",
+    "command": [
+      "make",
+      "-C",
+      "1-single-cycle",
+      "sim",
+      "UART_DIVIDER=42",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/uart/sw/mycpu/rv32i/strings.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q1-divider42.retire"
+    ],
+    "exit_code": 0,
+    "seconds": 9.75,
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q1-divider42.log",
+    "verdict": "PASS"
+  },
+  {
+    "name": "t1-q2-build-fixed",
+    "command": [
+      "make",
+      "-C",
+      "software",
+      "quicksort",
+      "ARCH=rv32i",
+      "BUILD=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/ram512",
+      "LDFLAGS=-march=rv32i -mabi=ilp32 -nostdlib -static -T /Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/link-512k.ld -Wl,--no-warn-rwx-segments"
+    ],
+    "exit_code": 0,
+    "seconds": 0.53,
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q2-build-fixed.log",
+    "verdict": "PASS"
+  },
+  {
+    "name": "t1-q2-fixed",
+    "command": [
+      "make",
+      "-C",
+      "1-single-cycle",
+      "sim",
+      "RAM_BYTES=524288",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/ram512/sw/mycpu/rv32i/quicksort.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q2-fixed.retire"
+    ],
+    "exit_code": 0,
+    "seconds": 9.74,
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t1-q2-fixed.log",
+    "verdict": "PASS"
+  },
+  {
+    "name": "t4-wait3-bench",
+    "command": [
+      "make",
+      "-C",
+      "4-pipeline",
+      "bench-one",
+      "I_WAIT=3",
+      "D_WAIT=2",
+      "VARIANT=Forward",
+      "ARCH=rv32im_zicsr",
+      "BENCH_OUT=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-q1.csv"
+    ],
+    "exit_code": 0,
+    "seconds": 16.45,
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-wait3-bench.log",
+    "verdict": "PASS"
+  },
+  {
+    "name": "t5-q2-wait3-bench",
+    "command": [
+      "make",
+      "-C",
+      "5-soc",
+      "bench-one",
+      "RAM_WAIT=3",
+      "VARIANT=Forward",
+      "ARCH=rv32im_zicsr",
+      "BENCH_OUT=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q2.csv"
+    ],
+    "exit_code": 0,
+    "seconds": 32.09,
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q2-wait3-bench.log",
+    "verdict": "PASS"
+  },
+  {
+    "name": "t5-q2-wait3-retire",
+    "command": [
+      "make",
+      "-C",
+      "5-soc",
+      "sim",
+      "RAM_WAIT=3",
+      "VARIANT=Forward",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/qrcode.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q2-wait3.retire"
+    ],
+    "exit_code": 0,
+    "seconds": 10.37,
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q2-wait3-retire.log",
+    "verdict": "PASS"
+  },
+  {
+    "name": "t4-wait3-depth",
+    "command": [
+      "make",
+      "-C",
+      "4-pipeline",
+      "sim",
+      "I_WAIT=3",
+      "D_WAIT=2",
+      "VARIANT=Forward",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/sw/mycpu/rv32im_zicsr/report-hazard.elf",
+      "SIM_ARGS=+trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-wait3-depth.fst +obs-trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-wait3-depth.obs +obs-task=T4 +obs-variant=Forward +retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-wait3-depth.retire"
+    ],
+    "exit_code": 0,
+    "seconds": 0.5,
+    "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-wait3-depth.log",
+    "verdict": "PASS"
+  },
+  {
+    "name": "t5-q2-wave",
+    "command": [
+      "make",
+      "-C",
+      "5-soc",
+      "sim",
+      "RAM_WAIT=3",
+      "VARIANT=Forward",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/qrcode.elf",
+      "SIM_ARGS=+trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q2-wave.fst +trace-start=15370681 +obs-trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t5-q2-wave.obs +obs-task=T5 +obs-variant=Forward +obs-start=15370681 +obs-cycles=100"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "t4-q1-wave",
+    "command": [
+      "make",
+      "-C",
+      "4-pipeline",
+      "sim",
+      "I_WAIT=3",
+      "D_WAIT=2",
+      "VARIANT=Forward",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/dhrystone.elf",
+      "SIM_ARGS=+trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-q1-wave.fst +trace-start=16590 +obs-trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-q1-wave.obs +obs-task=T4 +obs-variant=Forward +obs-start=16590 +obs-cycles=666140 +retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-q1-wave.retire"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "build-fetch",
+    "command": [
+      "make",
+      "-C",
+      "software",
+      "report-fetch",
+      "ARCH=rv32im_zicsr",
+      "BUILD=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "t4-fetch-diagnostic",
+    "command": [
+      "make",
+      "-C",
+      "4-pipeline",
+      "sim",
+      "VARIANT=Forward",
+      "I_WAIT=3",
+      "D_WAIT=2",
+      "ELF=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/sw/mycpu/rv32im_zicsr/report-fetch.elf",
+      "SIM_ARGS=+retire-log=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-fetch-diagnostic.retire +trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-fetch-diagnostic.fst +obs-trace=/Users/ggyy_0822/Desktop/ca2026-mycpu/build/reports/20261215/t4-fetch-diagnostic.obs +obs-task=T4 +obs-variant=Forward"
+    ],
+    "exit_code": 0
+  }
+]

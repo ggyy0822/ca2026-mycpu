@@ -1,0 +1,16 @@
+{
+  "baseline21": {
+    "cycles": 66214,
+    "instret": 66214,
+    "failed_poll_iterations": 4258
+  },
+  "prediction42": {
+    "cycles": 108648,
+    "instret": 108648,
+    "failed_poll_iterations": 10320
+  },
+  "template_instructions": 36408,
+  "characters": 232,
+  "extra_nonpoll_instructions": 2784,
+  "failed_poll_instructions": 29806
+}
