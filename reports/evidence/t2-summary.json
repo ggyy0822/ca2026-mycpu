@@ -1,0 +1,61 @@
+{
+  "q1": {
+    "c34": 2339686,
+    "i34": 2063130,
+    "c66": 2599974,
+    "i66": 2063130,
+    "normal_from_counts": 8134,
+    "special_from_counts": 0,
+    "normal_from_log": 8134,
+    "special_from_log": 0,
+    "total": 8134,
+    "idle": {
+      "34": 8134
+    }
+  },
+  "q2_counts": {
+    "rv32im_summary": [
+      806719,
+      805291
+    ],
+    "rv32i_summary": [
+      815119,
+      815119
+    ]
+  },
+  "same_operands_example": {
+    "hardware": {
+      "cycle": 803257,
+      "pc": 2147488520,
+      "inst": 53835699,
+      "op": 7,
+      "a": 7,
+      "b": 10,
+      "result": 7,
+      "special": false,
+      "rd": 15
+    },
+    "software": {
+      "name": "__umodsi3",
+      "a": 7,
+      "b": 10,
+      "pc": 2147492544,
+      "return_pc": 2147488740,
+      "start_index": 798704,
+      "start_cycle": 798704,
+      "instructions": 16,
+      "end_cycle": 798720
+    }
+  },
+  "q3": {
+    "cycle": 2339443,
+    "pc": 2147491428,
+    "inst": 53835699,
+    "op": 7,
+    "a": 6,
+    "b": 10,
+    "result": 6,
+    "special": false,
+    "rd": 15
+  }
+}

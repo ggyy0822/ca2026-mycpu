@@ -111,7 +111,7 @@ int main(void)
         "partition: mcycle - minstret %s the sum of events 1, 4, 5, 6, 7, 8\n",
         exact ? "equals" : "differs from");
     printf("traps in the loop: %u\n", (unsigned) c[4]);
-    printf("taken branches counted: %u\n", (unsigned) c[3]);
+    printf("perf: taken branches counted: %u\n", (unsigned) c[3]);
     CSRW(mcountinhibit, 0);
     return exact ? 0 : 1;
 }
