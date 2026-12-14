@@ -11,3 +11,6 @@ expected.txt whitespace=-blank-at-eof,-trailing-space
 /5-soc/doc/bus-waves.png binary
 /handout/img/*.png binary
 /web/examples/**/uart.bin binary
+
+# Preserve significant unified-diff context and payload whitespace in this generated attachment.
+submission/bootcamp.patch whitespace=-blank-at-eol

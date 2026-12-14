@@ -39,6 +39,9 @@ class WaitStates(waits: WaitSpec, accessAtAccept: Boolean, depth: Int = 4) exten
   val tail                = RegInit(0.U(log2Ceil(depth).max(1).W))
   val count               = RegInit(0.U(log2Ceil(depth + 1).W))
   def next(p: UInt): UInt = Mux(p === (depth - 1).U, 0.U, p + 1.U)
+  // A single-entry Vec uses a constant index; its pointer register still has one bit.
+  val head_index = if (depth == 1) 0.U else head
+  val tail_index = if (depth == 1) 0.U else tail
 
   // the wait states of the request presented in this cycle
   val draw: UInt = waits match {
@@ -48,7 +51,7 @@ class WaitStates(waits: WaitSpec, accessAtAccept: Boolean, depth: Int = 4) exten
       (lfsr % (max + 1).U).pad(6)
   }
 
-  val due     = count =/= 0.U && delays(head) === 0.U
+  val due     = count =/= 0.U && delays(head_index) === 0.U
   val through = count === 0.U && draw === 0.U // straight through, in this cycle
 
   io.out.req.valid := false.B
@@ -68,10 +71,10 @@ class WaitStates(waits: WaitSpec, accessAtAccept: Boolean, depth: Int = 4) exten
     io.in.req.ready  := room && io.out.req.ready
     when(!through) {
       io.in.resp.valid := due
-      io.in.resp.bits  := answers(head)
+      io.in.resp.bits  := answers(head_index)
       answered         := due
     }
-    when(enqueue)(answers(tail) := io.out.resp.bits)
+    when(enqueue)(answers(tail_index) := io.out.resp.bits)
   } else {
     // the device is asked when the head entry is due, or by a request that passes straight through
     val requests = Reg(Vec(depth, new riscv.MemReq))
@@ -80,17 +83,17 @@ class WaitStates(waits: WaitSpec, accessAtAccept: Boolean, depth: Int = 4) exten
     }.otherwise {
       io.in.req.ready  := room
       io.out.req.valid := due
-      io.out.req.bits  := requests(head)
+      io.out.req.bits  := requests(head_index)
       io.in.resp.valid := due && io.out.resp.valid
       answered         := due && io.out.resp.valid
     }
-    when(enqueue)(requests(tail) := io.in.req.bits)
+    when(enqueue)(requests(tail_index) := io.in.req.bits)
   }
 
   for (d <- delays) when(d =/= 0.U)(d := d - 1.U)
   when(enqueue) {
-    delays(tail) := Mux(draw === 0.U, 0.U, draw - 1.U)
-    tail         := next(tail)
+    delays(tail_index) := Mux(draw === 0.U, 0.U, draw - 1.U)
+    tail               := next(tail)
   }
   when(answered)(head := next(head))
   count := count + enqueue.asUInt - answered.asUInt

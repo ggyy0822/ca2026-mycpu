@@ -1,0 +1,174 @@
+diff --git a/riscv/src/main/scala/riscv/Alu.scala b/riscv/src/main/scala/riscv/Alu.scala
+index a0768e5..55e2c92 100644
+--- a/riscv/src/main/scala/riscv/Alu.scala
++++ b/riscv/src/main/scala/riscv/Alu.scala
+@@ -13,6 +13,27 @@ class Alu(width: Int = 32) extends Module {
+     val b   = Input(UInt(width.W))
+     val out = Output(UInt(width.W))
+   })
++  val shamt  = io.b(log2Ceil(width) - 1, 0)
++  val isSub  = Seq(AluOp.Sub, AluOp.Slt, AluOp.Sltu).map(_ === io.op).reduce(_ || _)
++  val bMod   = Mux(isSub, ~io.b, io.b)
++  val sumExt = io.a +& bMod + isSub
+ 
+-  io.out := ??? // Exercise: compute `a op b` for every AluOp
++  val ltSigned = Mux(io.a(width - 1) ^ io.b(width - 1), io.a(width - 1), sumExt(width - 1))
++  val cmpRes   = Mux(io.op === AluOp.Slt, ltSigned, !sumExt(width))
++
++  val revA     = Mux(io.op === AluOp.Sll, Reverse(io.a), io.a)
++  val fillSign = (io.op === AluOp.Sra) && io.a(width - 1)
++  val rawShift = (Cat(Fill(width, fillSign), revA) >> shamt)(width - 1, 0)
++  val shiftRes = Mux(io.op === AluOp.Sll, Reverse(rawShift), rawShift)
++
++  val logicRes = Mux(io.op === AluOp.Xor, io.a ^ io.b,
++                 Mux(io.op === AluOp.Or,  io.a | io.b, io.a & io.b))
++
++  val isShift = Seq(AluOp.Sll, AluOp.Srl, AluOp.Sra).map(_ === io.op).reduce(_ || _)
++  val isCmp   = (io.op === AluOp.Slt) || (io.op === AluOp.Sltu)
++  val isArith = (io.op === AluOp.Add) || (io.op === AluOp.Sub)
++
++  io.out := Mux(isArith, sumExt(width - 1, 0),
++            Mux(isCmp,   cmpRes,
++            Mux(isShift, shiftRes, logicRes)))
+ }
+diff --git a/riscv/src/main/scala/riscv/BranchUnit.scala b/riscv/src/main/scala/riscv/BranchUnit.scala
+index 63f9972..b2a8f39 100644
+--- a/riscv/src/main/scala/riscv/BranchUnit.scala
++++ b/riscv/src/main/scala/riscv/BranchUnit.scala
+@@ -15,5 +15,17 @@ class BranchUnit extends Module {
+     val taken  = Output(Bool())
+   })
+ 
+-  io.taken := ??? // Exercise: compare a and b as funct3 says
++  val diffExt  = io.a +& ~io.b + 1.U
++  val isZero   = !diffExt(31, 0).orR
++  val signDiff = io.a(31) ^ io.b(31)
++
++  // 從減法結果推導有號與無號小於（無需額外比較器）
++  val ltS = Mux(signDiff, io.a(31), diffExt(31))
++  val ltU = !diffExt(32)
++
++  // 依據 funct3(2) 與 funct3(1) 選擇比較條件，並利用 XOR (^) 處理 funct3(0) 的反向邏輯
++  val lessRes = Mux(io.funct3(1), ltU, ltS)
++  val baseCmp = Mux(io.funct3(2), lessRes, isZero)
++
++  io.taken := baseCmp ^ io.funct3(0)
+ }
+diff --git a/riscv/src/main/scala/riscv/DecodeRows.scala b/riscv/src/main/scala/riscv/DecodeRows.scala
+index ba5d732..5bdeef2 100644
+--- a/riscv/src/main/scala/riscv/DecodeRows.scala
++++ b/riscv/src/main/scala/riscv/DecodeRows.scala
+@@ -28,7 +28,7 @@ object DecodeRows {
+     "BLT"   -> branch,
+     "BGE"   -> branch,
+     "BLTU"  -> branch,
+-    "BGEU"  -> ??? /* Exercise */,
++    "BGEU"  -> branch, 
+     "LB"    -> load,
+     "LH"    -> load,
+     "LW"    -> load,
+@@ -39,7 +39,7 @@ object DecodeRows {
+     "SW"    -> store,
+     "ADDI"  -> imm(Add),
+     "SLTI"  -> imm(Slt),
+-    "SLTIU" -> ??? /* Exercise */,
++    "SLTIU" -> imm(Sltu),
+     "XORI"  -> imm(Xor),
+     "ORI"   -> imm(Or),
+     "ANDI"  -> imm(And),
+@@ -54,7 +54,7 @@ object DecodeRows {
+     "SLTU"   -> reg(Sltu),
+     "XOR"    -> reg(Xor),
+     "SRL"    -> reg(Srl),
+-    "SRA"    -> ??? /* Exercise */,
++    "SRA"    -> reg(Sra), 
+     "OR"     -> reg(Or),
+     "AND"    -> reg(And),
+     "FENCE"  -> Row(Kind.Fence), // a no-op here: nothing else matters
+diff --git a/riscv/src/main/scala/riscv/Forward.scala b/riscv/src/main/scala/riscv/Forward.scala
+index 70f5c12..677def7 100644
+--- a/riscv/src/main/scala/riscv/Forward.scala
++++ b/riscv/src/main/scala/riscv/Forward.scala
+@@ -21,6 +21,11 @@ class Forward extends Module {
+     val memWb    = Input(Valid(new Result)) // the instruction two ahead
+     val value    = Output(UInt(32.W))
+   })
++  val isNonZero = io.rs.orR
++  val matchMem  = io.exMem.valid && isNonZero && !(io.exMem.bits.rd ^ io.rs).orR
++  val matchWb   = io.memWb.valid && isNonZero && !(io.memWb.bits.rd ^ io.rs).orR
+ 
+-  io.value := ??? // Exercise
+-}
++  // 先從暫存器堆與 MEM/WB 之間二選一，再由較新的 EX/MEM 覆蓋（確保 EX/MEM 優先權高於 MEM/WB）
++  val fromWbOrReg = Mux(matchWb, io.memWb.bits.value, io.regValue)
++  io.value       := Mux(matchMem, io.exMem.bits.value, fromWbOrReg)
++}
+\ No newline at end of file
+diff --git a/riscv/src/main/scala/riscv/LoadExtend.scala b/riscv/src/main/scala/riscv/LoadExtend.scala
+index b4cc65f..3863d62 100644
+--- a/riscv/src/main/scala/riscv/LoadExtend.scala
++++ b/riscv/src/main/scala/riscv/LoadExtend.scala
+@@ -16,6 +16,28 @@ class LoadExtend extends Module {
+     val rdata  = Input(UInt(32.W))
+     val value  = Output(UInt(32.W))
+   })
++  // 1. 位元組對齊：利用 offset (2 bits) 計算右移位元數 (0, 8, 16, 24 bits)，將目標資料對齊到最低位
++  val shiftBits = Cat(io.offset(1, 0), 0.U(3.W))
++  val aligned   = io.rdata >> shiftBits
+ 
+-  io.value := ??? // Exercise: shift the bytes down, then extend them as funct3 says
++  // 2. 解碼 funct3 規律：
++  //    funct3(1, 0): 00 -> Byte (8-bit), 01 -> Halfword (16-bit), 10 -> Word (32-bit)
++  //    funct3(2):    0 -> 有號擴展 (Sign-extend), 1 -> 無號擴展 (Zero-extend)
++  val isWord   = io.funct3(1)
++  val isHalf   = io.funct3(0)
++  val isSigned = !io.funct3(2)
++
++  // 3. 動態決定符號位：Halfword 看 bit 15，Byte 看 bit 7；若為無號擴展則強制為 0
++  val rawSign = Mux(isHalf, aligned(15), aligned(7))
++  val extBit  = isSigned && rawSign
++
++  // 4. 透過位元遮罩一次組裝 32-bit 輸出（無需分 5 個分支）：
++  //    - 低 8 位 [7:0]：所有 Load 指令皆直接保留
++  //    - 中 8 位 [15:8]：Halfword 或 Word 保留原值，Byte 填入 extBit
++  //    - 高 16 位 [31:16]：僅 Word 保留原值，Byte 與 Halfword 皆填入 extBit
++  val byte0 = aligned(7, 0)
++  val byte1 = Mux(isHalf || isWord, aligned(15, 8), Fill(8, extBit))
++  val upper = Mux(isWord, aligned(31, 16), Fill(16, extBit))
++
++  io.value := Cat(upper, byte1, byte0)
+ }
+diff --git a/riscv/src/main/scala/riscv/PipelineFlush.scala b/riscv/src/main/scala/riscv/PipelineFlush.scala
+index 52549ec..9223e4c 100644
+--- a/riscv/src/main/scala/riscv/PipelineFlush.scala
++++ b/riscv/src/main/scala/riscv/PipelineFlush.scala
+@@ -19,7 +19,7 @@ class PipelineFlush extends Module {
+     val flushExMem = Output(Bool()) // the instruction in EX does not enter MEM
+   })
+ 
+-  io.flushIfId  := ??? // Exercise
+-  io.flushIdEx  := ??? // Exercise
+-  io.flushExMem := ??? // Exercise
++  io.flushIfId  := io.redirect || io.halt // Exercise
++  io.flushIdEx  := io.redirect || io.halt // Exercise
++  io.flushExMem := io.halt // Exercise
+ }
+diff --git a/riscv/src/main/scala/riscv/UartTx.scala b/riscv/src/main/scala/riscv/UartTx.scala
+index ebf18c8..a1adc3b 100644
+--- a/riscv/src/main/scala/riscv/UartTx.scala
++++ b/riscv/src/main/scala/riscv/UartTx.scala
+@@ -22,12 +22,12 @@ class UartTx(divider: Int) extends Module {
+   io.txd  := Mux(io.busy, frame(0), true.B)
+ 
+   when(!io.busy && io.send.valid) {
+-    frame := ??? // Exercise: the stop bit, the data, and the start bit (sent first)
++    frame := 1.U(1.W)##io.send.bits##0.U(1.W) // Exercise: the stop bit, the data, and the start bit (sent first)
+     left  := 10.U
+     count := (divider - 1).U
+   }.elsewhen(io.busy) {
+     when(count === 0.U) {
+-      frame := ??? // Exercise: the next bit to bit 0
++      frame := frame >> 1 // Exercise: the next bit to bit 0
+       left  := left - 1.U
+       count := (divider - 1).U
+     }.otherwise(count := count - 1.U)

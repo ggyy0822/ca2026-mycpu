@@ -1,0 +1,1659 @@
+{
+  "prepared_at": "2026-12-15T04:32:43.722730+08:00",
+  "base_before_submission": "24c7d47a170f341973866b479eb27b908e5a1415",
+  "tooling_commit": "66813538bb20846d7d15d66c9506b795a31799f9",
+  "review_status": "PENDING_PERSONAL_ANSWERS",
+  "remote_push_status": "LOCAL_PREPARATION_ONLY",
+  "excluded": [
+    "AGENTS.md deletion"
+  ],
+  "files": [
+    {
+      "path": "scripts/bootcamp-notebooks.py",
+      "group": "tooling",
+      "bytes": 3200,
+      "sha256": "2c96a5a2fa97937eb1668a33dfadad2cdc548afc1a542bb54f5782504e96b265"
+    },
+    {
+      "path": "scripts/test_bootcamp_notebooks.py",
+      "group": "tooling",
+      "bytes": 4159,
+      "sha256": "c5fd837b4fc1af42de03cb8fb77db90012112c3ffef48150880d0bf2e7d8292e"
+    },
+    {
+      "path": "scripts/test_qr_text.py",
+      "group": "tooling",
+      "bytes": 2250,
+      "sha256": "790b346868041d1e71f8161ae7744b535fdcd9d69caea275a70bffb2e4ee65b4"
+    },
+    {
+      "path": "software/Makefile",
+      "group": "tooling",
+      "bytes": 15364,
+      "sha256": "7d45d1be39669d5dd0ef85452b9a558ce3db9a8304f7cbfe477f5da81952738e"
+    },
+    {
+      "path": "1-single-cycle/src/main/scala/mycpu/singlecycle/CPU.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 9457,
+      "sha256": "6d5e09ee2e3487b044403c42e24d70a0bdcfdd9974fbddbd5054eb2ebc2ef9cc"
+    },
+    {
+      "path": "1-single-cycle/src/main/scala/mycpu/singlecycle/DataBus.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 2586,
+      "sha256": "34cd2aa73c48c3712a0340241f869a25f8f6e13e23085b253b879109ac311220"
+    },
+    {
+      "path": "1-single-cycle/src/main/scala/mycpu/singlecycle/Execute.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 4074,
+      "sha256": "d81df6d7f88b20958d207c90539932635e3e76ce51a97bf1989dbc414a9f1a90"
+    },
+    {
+      "path": "1-single-cycle/src/main/scala/mycpu/singlecycle/InstructionDecode.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 4105,
+      "sha256": "338b3add826cdd38c78890e3a39dd532734d00dfffbc9b99e00f1e2825eb86de"
+    },
+    {
+      "path": "1-single-cycle/src/main/scala/mycpu/singlecycle/InstructionFetch.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 2893,
+      "sha256": "dc295465b01c0611a2d66d38e43ad198b7b2e9c7bcb1263169a82da18787520e"
+    },
+    {
+      "path": "1-single-cycle/src/main/scala/mycpu/singlecycle/MemoryAccess.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 5435,
+      "sha256": "e957c0c09e07d3402447e870b2269a1dcf77362aecd69f055425a350f29eeda5"
+    },
+    {
+      "path": "1-single-cycle/src/main/scala/mycpu/singlecycle/WriteBack.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 1982,
+      "sha256": "4480cc4fbf7523039dd7cb045637acd41c604ba9f069e484b6522ab73a17d7ff"
+    },
+    {
+      "path": "2-rv32im/src/main/scala/mycpu/rv32im/Decode.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 14056,
+      "sha256": "93d89b7bd4d13b363fe5a313dda4e5ecd14a2ef97eaa2fa535930b4cd2bddd09"
+    },
+    {
+      "path": "2-rv32im/src/main/scala/mycpu/rv32im/Divider.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 12699,
+      "sha256": "c212a455c99da999765af52ab526627002d460650c68a81e70403730c7c0b674"
+    },
+    {
+      "path": "2-rv32im/src/main/scala/mycpu/rv32im/Execute.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 7128,
+      "sha256": "467696709c3eef124fb208b39b9dd9e1e65448bef678e4603a37e5bdc16aab35"
+    },
+    {
+      "path": "2-rv32im/src/main/scala/mycpu/rv32im/Multiplier.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 2351,
+      "sha256": "42f5dc75820caf6356cfcb870bee606bdcc6d2a2baf05da676e61b159a10d9a4"
+    },
+    {
+      "path": "3-csr-trap/src/main/scala/mycpu/csrtrap/CPU.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 16153,
+      "sha256": "d39a16b2f71be9d9d6981f42d2c7504a7f715fbbcec69a61bb6fe5e17f12bf2e"
+    },
+    {
+      "path": "3-csr-trap/src/main/scala/mycpu/csrtrap/Clint.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 5446,
+      "sha256": "8bcf84e0e22b0d5a03b7eee0990e14a454d7f6b86b9219d6fd607f7b01be20e5"
+    },
+    {
+      "path": "3-csr-trap/src/main/scala/mycpu/csrtrap/CsrFile.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 23787,
+      "sha256": "18c270d37bba7a7757739837d0d4ca46b4ea902c996e8ef8bed4355541535386"
+    },
+    {
+      "path": "4-pipeline/src/main/scala/mycpu/pipeline/CPU.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 29029,
+      "sha256": "6f953149804b2db2523d60fdcf5e168ebcf35ee5a34d47f2d77c489a48fa82e1"
+    },
+    {
+      "path": "4-pipeline/src/main/scala/mycpu/pipeline/Fetch.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 5804,
+      "sha256": "069c3b269c1251de09a40dc0ec26cb067656316aa8601218d9b52366d875d4b2"
+    },
+    {
+      "path": "4-pipeline/src/main/scala/mycpu/pipeline/Hazard.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 4385,
+      "sha256": "1b95b0ddabdc45ab74c759756c866d52fbe3e0d2e1d42a41701a58a2ff1a5c96"
+    },
+    {
+      "path": "4-pipeline/src/main/scala/mycpu/pipeline/Stage.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 2714,
+      "sha256": "ee6c4c3a0458246662c38b5e14497a320e716f6c575490eaa371adaee87f356d"
+    },
+    {
+      "path": "4-pipeline/src/main/scala/mycpu/pipeline/WaitStates.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 4557,
+      "sha256": "c570a2a438afe3ceb75bad5b41b0579642b199c721390af91d80f88c5eb11645"
+    },
+    {
+      "path": "5-soc/src/main/scala/mycpu/soc/Axi4LiteChecker.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 6664,
+      "sha256": "a32241a5148ef9e6316ed6d88762f3e6a259a3c10115138f533c4fd04e93a341"
+    },
+    {
+      "path": "5-soc/src/main/scala/mycpu/soc/Axi4LiteMaster.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 7807,
+      "sha256": "664bee5b85a25928bf66fb58db31681f43df5d6a3311c7b28200d92570590aae"
+    },
+    {
+      "path": "5-soc/src/main/scala/mycpu/soc/Axi4LiteSlave.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 8505,
+      "sha256": "e76c3f6dae7266718a415997611b86d1c4578c0ecc882814997c31714a87caaf"
+    },
+    {
+      "path": "5-soc/src/main/scala/mycpu/soc/Axi4LiteXbar.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 16351,
+      "sha256": "12bb3f2bd65bf233b9aa623970e83eb0310d58c60a88c1da062b82e2fdb73327"
+    },
+    {
+      "path": "5-soc/src/main/scala/mycpu/soc/Vga.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 14296,
+      "sha256": "30a87e819df13722bc1bb47d9739714a8066eed958bde8bdfa708107a3a6ed12"
+    },
+    {
+      "path": "software/programs/quiz-arith/routines.S",
+      "group": "rtl_quiz_or_test",
+      "bytes": 3377,
+      "sha256": "0ccaad963eb229b8b723f3c8763cd2255879991493848732fb098543d357627d"
+    },
+    {
+      "path": "software/programs/quiz-enc/routines.S",
+      "group": "rtl_quiz_or_test",
+      "bytes": 2021,
+      "sha256": "4268a9aa421e009edd55df7b0e1a969d9d03b84bac04bdd2f81a9156e7d8fa50"
+    },
+    {
+      "path": "software/programs/quiz-nn/routines.S",
+      "group": "rtl_quiz_or_test",
+      "bytes": 3587,
+      "sha256": "2f096ed5ee9e75c09851387282da2a6b356f7f902356513e64bf26f7bb85104c"
+    },
+    {
+      "path": "software/programs/quiz-sine/routines.S",
+      "group": "rtl_quiz_or_test",
+      "bytes": 1874,
+      "sha256": "ad809b5f41c6c922d0e4f75df92cfae01203ed1819e995fb36ceced5a5a5c78f"
+    },
+    {
+      "path": "5-soc/src/test/scala/mycpu/soc/VgaSpec.scala",
+      "group": "rtl_quiz_or_test",
+      "bytes": 2867,
+      "sha256": "47c3b564fee8269dec1140312fa2e67ec29c37f15cb7ba058fdd2ffcd327c584"
+    }
+  ],
+  "fresh_program_checks": [
+    {
+      "name": "t1-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "1-single-cycle",
+        "test-programs"
+      ],
+      "exit_code": 0,
+      "seconds": 16.07,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t1-test-programs.log",
+      "sha256": "f2a5b9300fec0a6ee9ee2201933883dabd043483a62f34988fd18c2fdc75146f"
+    },
+    {
+      "name": "t1-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "1-single-cycle",
+        "check-rv32emu"
+      ],
+      "exit_code": 0,
+      "seconds": 6.98,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t1-check-rv32emu.log",
+      "sha256": "31299de96ec55ee75b45c8065e839861f0ec12dd6311f59f9dbc8177c93afb1c"
+    },
+    {
+      "name": "t2-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "2-rv32im",
+        "test-programs"
+      ],
+      "exit_code": 0,
+      "seconds": 5.26,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t2-test-programs.log",
+      "sha256": "7a7459e352cbeb0ee72c49292033d8416401a87149150f87b63bfcb3732b11b3"
+    },
+    {
+      "name": "t2-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "2-rv32im",
+        "check-rv32emu"
+      ],
+      "exit_code": 0,
+      "seconds": 5.75,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t2-check-rv32emu.log",
+      "sha256": "b2fd60750852e42b5870d82df510fda88002a907da9e16e32991e39673505be4"
+    },
+    {
+      "name": "t3-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "test-programs"
+      ],
+      "exit_code": 0,
+      "seconds": 5.98,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t3-test-programs.log",
+      "sha256": "7f57432f80283f7ffa48bbb03ab84812469ebf428bfbce03365f4f0ef5699654"
+    },
+    {
+      "name": "t3-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "check-rv32emu"
+      ],
+      "exit_code": 0,
+      "seconds": 6.83,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t3-check-rv32emu.log",
+      "sha256": "b0b5af58aaede65f59d8a11ec8c7c6b6e8734131ace52868bb5c82c5126c992f"
+    },
+    {
+      "name": "t4-stall-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "test-programs",
+        "VARIANT=Stall"
+      ],
+      "exit_code": 0,
+      "seconds": 22.1,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t4-stall-test-programs.log",
+      "sha256": "64e130d3a58e0a37bf3c1327e60d332ce2ea6d5629c2da60e4f8cdb85bd28c79"
+    },
+    {
+      "name": "t4-stall-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "check-rv32emu",
+        "VARIANT=Stall"
+      ],
+      "exit_code": 0,
+      "seconds": 12.32,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t4-stall-check-rv32emu.log",
+      "sha256": "95d3e91a8a8ecd2841c078af9776df75dff5405cbae6f3823f939b2bd88dbf0a"
+    },
+    {
+      "name": "t4-forward-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "test-programs",
+        "VARIANT=Forward"
+      ],
+      "exit_code": 0,
+      "seconds": 17.08,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t4-forward-test-programs.log",
+      "sha256": "57746a03347ac3c39b029ec5c4d66d718fe09bcf3a6af5607a235cbabbd25fd4"
+    },
+    {
+      "name": "t4-forward-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "check-rv32emu",
+        "VARIANT=Forward"
+      ],
+      "exit_code": 0,
+      "seconds": 9.27,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t4-forward-check-rv32emu.log",
+      "sha256": "6ed9b3e11b2b83199e1a22d8b9dd6704b64c689f802710c8451aa89d2f9eae1e"
+    },
+    {
+      "name": "t4-earlybranch-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "test-programs",
+        "VARIANT=EarlyBranch"
+      ],
+      "exit_code": 0,
+      "seconds": 16.9,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t4-earlybranch-test-programs.log",
+      "sha256": "d44f81bf1a9b961b3733a30520a7fd32dd2a110c4270a06e90dbb0993cbe2b6c"
+    },
+    {
+      "name": "t4-earlybranch-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "check-rv32emu",
+        "VARIANT=EarlyBranch"
+      ],
+      "exit_code": 0,
+      "seconds": 9.06,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t4-earlybranch-check-rv32emu.log",
+      "sha256": "df3467a3feb386bc7aeb20932984655b2b71826689ee33e753a7646b198d8737"
+    },
+    {
+      "name": "t5-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "test-programs"
+      ],
+      "exit_code": 0,
+      "seconds": 33.63,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t5-test-programs.log",
+      "sha256": "d0f069f53f4fe9ae0db71c8cd2d7b1bdfa2e8a7b3b1acdfd6c700d8ea6e8dbf7"
+    },
+    {
+      "name": "t5-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "check-rv32emu"
+      ],
+      "exit_code": 0,
+      "seconds": 25.34,
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/submission-20261215/t5-check-rv32emu.log",
+      "sha256": "81d22305f168a6f64431687139311c79e2c0cefddd057030fd72e9b07855c97e"
+    }
+  ],
+  "fresh_other_logs": [
+    {
+      "label": "script unit tests",
+      "path": "build/validation/submission-20261215/unittest.log",
+      "sha256": "5306b9d62930a8a968c37e4e7330431628248d879d88fa6b0117c902f76780ea"
+    },
+    {
+      "label": "format check corrected",
+      "path": "build/validation/submission-20261215/check-format-rerun.log",
+      "sha256": "cc4a7466a458fd3190779dda83164e87f360b376447b53386b57c6a7320bb368"
+    },
+    {
+      "label": "initial format failure retained",
+      "path": "build/validation/submission-20261215/check-format.log",
+      "sha256": "5a6152f809c289aa7f0518a7de974d2dc1678cc3cc46fdffb7f131e9c7eef03f"
+    }
+  ],
+  "existing_full_test_and_lint_records": [
+    {
+      "label": "T1 make test",
+      "log": "build/validation/t1/test.log",
+      "summary": [
+        "[info] Total number of tests run: 64",
+        "[info] Tests: succeeded 64, failed 0, canceled 0, ignored 0, pending 0",
+        "[info] All tests passed.",
+        "[info] Total number of tests run: 60",
+        "[info] Tests: succeeded 60, failed 0, canceled 0, ignored 0, pending 0",
+        "[info] All tests passed."
+      ],
+      "existing_record": true,
+      "sha256": "ee4ba173b488aa42c6f45dcdf6daee88c760e2d782d8439a0d1bfcc2ad53f1b0"
+    },
+    {
+      "label": "T1 lint",
+      "log": "build/validation/t1/lint.log",
+      "summary": [
+        "  LINT     /Users/ggyy_0822/Desktop/ca2026-mycpu/build/t1/gen/SimTop.sv: no warnings"
+      ],
+      "existing_record": true,
+      "sha256": "01acea30655279879f78041e3469f63260aefc741dc04836ddc67c20f8a475b6"
+    },
+    {
+      "label": "T2 make test",
+      "log": "build/validation/hw3-t2-t5.rCqd172K/2-rv32im-test.log",
+      "summary": [
+        "[info] Total number of tests run: 70",
+        "[info] Tests: succeeded 70, failed 0, canceled 0, ignored 0, pending 0",
+        "[info] All tests passed."
+      ],
+      "existing_record": true,
+      "sha256": "18958459cade829efcfe7af22a69804089926df103891a19eddb083629dcfd60"
+    },
+    {
+      "label": "T2 lint",
+      "log": "build/validation/hw3-t2-t5.rCqd172K/2-rv32im-lint.log",
+      "summary": [
+        "  LINT     /Users/ggyy_0822/Desktop/ca2026-mycpu/build/t2/gen/SimTop.sv: no warnings"
+      ],
+      "existing_record": true,
+      "sha256": "6650fc8a2c8e909ed3495c61ab77b090973840faf47388474700cca9e55014c0"
+    },
+    {
+      "label": "T3 make test (修正後完整重跑)",
+      "log": "build/validation/t3-t4-regression.0i08h9z4/3-csr-trap-test.log",
+      "summary": [
+        "[info] Total number of tests run: 141",
+        "[info] Tests: succeeded 141, failed 0, canceled 0, ignored 0, pending 0",
+        "[info] All tests passed."
+      ],
+      "existing_record": true,
+      "sha256": "97056e26f5a287fc1a045389c0d07325e582e04abe8f40c25f2a838cc19980b6"
+    },
+    {
+      "label": "T3 lint",
+      "log": "build/validation/t3-lint-fix.hHZOro9E/lint.log",
+      "summary": [
+        "  LINT     /Users/ggyy_0822/Desktop/ca2026-mycpu/build/t3/gen/SimTop.sv: no warnings"
+      ],
+      "existing_record": true,
+      "sha256": "8aea603476959f880fa364c912bc5b6d2c8194cc2ad2c55ddc7fc621915e2941"
+    },
+    {
+      "label": "T4 make test (修正後完整重跑)",
+      "log": "build/validation/t3-t4-regression.0i08h9z4/4-pipeline-test.log",
+      "summary": [
+        "[info] Total number of tests run: 44",
+        "[info] Tests: succeeded 44, failed 0, canceled 0, ignored 0, pending 0",
+        "[info] All tests passed."
+      ],
+      "existing_record": true,
+      "sha256": "ddd78dc8c82fb7d438c37ce6eec55a45827c20feeca5c780699fd3bc4ac4b709"
+    },
+    {
+      "label": "T4 lint",
+      "log": "build/validation/t4-waitstates.KiBFFHWm/lint.log",
+      "summary": [
+        "  LINT     /Users/ggyy_0822/Desktop/ca2026-mycpu/build/t4-forward/gen/SimTop.sv: no warnings"
+      ],
+      "existing_record": true,
+      "sha256": "9579a3df2ff8fb4553083232be490041e68e784e435f507e50d28129ec3e3db2"
+    },
+    {
+      "label": "T5 make test",
+      "log": "build/validation/hw3-t2-t5.rCqd172K/5-soc-test.log",
+      "summary": [
+        "[info] Total number of tests run: 117",
+        "[info] Tests: succeeded 117, failed 0, canceled 0, ignored 0, pending 0",
+        "[info] All tests passed."
+      ],
+      "existing_record": true,
+      "sha256": "9ad15a3912a3a4292802d1745582079c7dc469b0812b1e28cefd517a8e36c54b"
+    },
+    {
+      "label": "T5 lint",
+      "log": "build/validation/hw3-t2-t5.rCqd172K/5-soc-lint.log",
+      "summary": [
+        "  LINT     /Users/ggyy_0822/Desktop/ca2026-mycpu/build/t5-forward/gen/SimTop.sv: no warnings"
+      ],
+      "existing_record": true,
+      "sha256": "7ec6ed617b2b1806e3cc068cd1031c3b1dd6d7ff7e790f82b4b2986b742b18e6"
+    }
+  ],
+  "existing_other_checks": [
+    {
+      "name": "bootcamp-patch",
+      "command": [
+        "make",
+        "bootcamp-patch"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:26:24.665242+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/bootcamp-patch.log",
+      "exit_code": 0,
+      "seconds": 0.41,
+      "verdict": "PASS",
+      "sha256": "449513f7804cdf3ea10e7cd77d79b47935402f917dd419e6f205fd6c9eb8275c",
+      "existing_record": true
+    },
+    {
+      "name": "t2-isa",
+      "command": [
+        "make",
+        "-C",
+        "2-rv32im",
+        "test-riscv-tests"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:26:25.074100+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t2-isa.log",
+      "exit_code": 0,
+      "seconds": 12.03,
+      "verdict": "PASS",
+      "sha256": "b45615c186da803a9a28ca3934ab8959d9adf93737733de9ff5d09e0dfe444ea",
+      "existing_record": true
+    },
+    {
+      "name": "t2-isa-mutant-sra",
+      "command": [
+        "make",
+        "-C",
+        "2-rv32im",
+        "test-riscv-tests",
+        "MUTANT=sra"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:26:37.103706+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t2-isa-mutant-sra.log",
+      "exit_code": 2,
+      "seconds": 11.5,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "ab80d314f57e826719036f3613516487de78af485580e57545dcb98d32691926",
+      "existing_record": true
+    },
+    {
+      "name": "t2-isa-mutant-no-sign-fix",
+      "command": [
+        "make",
+        "-C",
+        "2-rv32im",
+        "test-riscv-tests",
+        "MUTANT=no-sign-fix"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:26:48.604535+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t2-isa-mutant-no-sign-fix.log",
+      "exit_code": 2,
+      "seconds": 11.9,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "59f3a9fffe62cd93e4166038e84ab1dc66b6ede3a24d95c0db9621f1b34df1f0",
+      "existing_record": true
+    },
+    {
+      "name": "t2-isa-mutant-mulh-unsigned",
+      "command": [
+        "make",
+        "-C",
+        "2-rv32im",
+        "test-riscv-tests",
+        "MUTANT=mulh-unsigned"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:27:00.508348+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t2-isa-mutant-mulh-unsigned.log",
+      "exit_code": 2,
+      "seconds": 11.86,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "ae8ac5e3492e741495416d20e56586279b358b1dba11f46115f56157ddb4a2f4",
+      "existing_record": true
+    },
+    {
+      "name": "t2-isa-mutant-no-div-stall",
+      "command": [
+        "make",
+        "-C",
+        "2-rv32im",
+        "test-riscv-tests",
+        "MUTANT=no-div-stall"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:27:12.373293+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t2-isa-mutant-no-div-stall.log",
+      "exit_code": 2,
+      "seconds": 11.59,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "07cabbe5739a91b1a3f07c5c9e8d5a7625e3a8812bf077908f8a618682e779dd",
+      "existing_record": true
+    },
+    {
+      "name": "t3-isa",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "test-riscv-tests"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:27:23.967319+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t3-isa.log",
+      "exit_code": 0,
+      "seconds": 12.38,
+      "verdict": "PASS",
+      "sha256": "72f6f633922a79bcbd89bc267d0a5a58a89de3559a7d7c3fd0a8ca05e2b6934b",
+      "existing_record": true
+    },
+    {
+      "name": "t3-isa-mutant-sra",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "test-riscv-tests",
+        "MUTANT=sra"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:27:36.351858+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t3-isa-mutant-sra.log",
+      "exit_code": 2,
+      "seconds": 12.52,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "b531b69a62f5bc7b85fa2b9ea2468847eed061df6bfda499893a5ff635c3f495",
+      "existing_record": true
+    },
+    {
+      "name": "t3-isa-mutant-no-sign-fix",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "test-riscv-tests",
+        "MUTANT=no-sign-fix"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:27:48.876331+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t3-isa-mutant-no-sign-fix.log",
+      "exit_code": 2,
+      "seconds": 12.28,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "ca9cfa8bec3bd1e5df827fc4bf7f021976ba3318dcc5f590f29d752bacb3d709",
+      "existing_record": true
+    },
+    {
+      "name": "t3-isa-mutant-mtip-bit5",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "test-riscv-tests",
+        "MUTANT=mtip-bit5"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:28:01.161376+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t3-isa-mutant-mtip-bit5.log",
+      "exit_code": 2,
+      "seconds": 23.15,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "277a804775f7887c39420400178abed18cd322bb04d72008ff07eb107eba3d15",
+      "existing_record": true
+    },
+    {
+      "name": "t3-isa-mutant-mret-no-mpie",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "test-riscv-tests",
+        "MUTANT=mret-no-mpie"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:28:24.315167+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t3-isa-mutant-mret-no-mpie.log",
+      "exit_code": 2,
+      "seconds": 12.6,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "ffb524a436b96e276812dc37eef1cb1bfe6c57f0453de90b1a14e76c2f55ae01",
+      "existing_record": true
+    },
+    {
+      "name": "t3-isa-mutant-no-illegal-csr",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "test-riscv-tests",
+        "MUTANT=no-illegal-csr"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:28:36.912211+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t3-isa-mutant-no-illegal-csr.log",
+      "exit_code": 2,
+      "seconds": 12.17,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "d403d09ea56e6c9b5a25d52742abe1b0fd93fef4e60d19d773fbdbccd3e98321",
+      "existing_record": true
+    },
+    {
+      "name": "t3-isa-mutant-csr-always-writes",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "test-riscv-tests",
+        "MUTANT=csr-always-writes"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:28:49.087689+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t3-isa-mutant-csr-always-writes.log",
+      "exit_code": 2,
+      "seconds": 12.24,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "971183b234b4483ebc4d7ba3231331ae7496ae43c68658314109e00a8fd4e73b",
+      "existing_record": true
+    },
+    {
+      "name": "t3-isa-mutant-mtval-zero",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "test-riscv-tests",
+        "MUTANT=mtval-zero"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:29:01.332050+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t3-isa-mutant-mtval-zero.log",
+      "exit_code": 2,
+      "seconds": 12.34,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "34584af6b515f59d08eeb7238fe3405e078da3cf0f5dee1387a1f17594bca7c8",
+      "existing_record": true
+    },
+    {
+      "name": "t4-isa",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "test-riscv-tests"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:29:13.669059+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t4-isa.log",
+      "exit_code": 0,
+      "seconds": 26.56,
+      "verdict": "PASS",
+      "sha256": "fa81421ad526e1cfcab454c648c36309cea419a86bde87ec04395c7f66f347fa",
+      "existing_record": true
+    },
+    {
+      "name": "t4-isa-mutant-sra",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "test-riscv-tests",
+        "MUTANT=sra"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:29:40.228648+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t4-isa-mutant-sra.log",
+      "exit_code": 2,
+      "seconds": 12.56,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "9ae947ff90c4d52b3c9464633f8727f777364b84c152859224c8122a880d2c32",
+      "existing_record": true
+    },
+    {
+      "name": "t4-isa-mutant-no-forward-mem",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "test-riscv-tests",
+        "MUTANT=no-forward-mem"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:29:52.791892+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t4-isa-mutant-no-forward-mem.log",
+      "exit_code": 2,
+      "seconds": 9.77,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "1b9072db8b65caf4f60d7ba57fba4729e3563fe615ad0f0c45947bdf2abb7495",
+      "existing_record": true
+    },
+    {
+      "name": "t4-isa-mutant-no-flush",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "test-riscv-tests",
+        "MUTANT=no-flush"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:30:02.559791+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t4-isa-mutant-no-flush.log",
+      "exit_code": 2,
+      "seconds": 10.61,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "3691a8d1102f9a753e429c03e9eee288a270929d0f9d3a5f15df722bdc5641ea",
+      "existing_record": true
+    },
+    {
+      "name": "t4-isa-mutant-mtip-bit5",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "test-riscv-tests",
+        "MUTANT=mtip-bit5"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:30:13.166060+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t4-isa-mutant-mtip-bit5.log",
+      "exit_code": 2,
+      "seconds": 22.93,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "32ae3beb59ca2030a2ec151456cb62047f41b565e3ad2b34d7124cea27cdf36f",
+      "existing_record": true
+    },
+    {
+      "name": "t5-isa",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "test-riscv-tests"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:30:36.094606+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t5-isa.log",
+      "exit_code": 0,
+      "seconds": 30.26,
+      "verdict": "PASS",
+      "sha256": "f93b7241251a18393876f102057d1d1e043304cc08a327584211581b6a62074b",
+      "existing_record": true
+    },
+    {
+      "name": "t5-isa-mutant-no-decerr",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "test-riscv-tests",
+        "MUTANT=no-decerr"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:31:06.359113+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t5-isa-mutant-no-decerr.log",
+      "exit_code": 2,
+      "seconds": 14.07,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "977f4f2a9d83e9beaaf054a6ac63e9344d72cd25e7575f90e6a0e94e0ec334d0",
+      "existing_record": true
+    },
+    {
+      "name": "t5-isa-mutant-ram-wstrb-reversed",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "test-riscv-tests",
+        "MUTANT=ram-wstrb-reversed"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:31:20.428517+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t5-isa-mutant-ram-wstrb-reversed.log",
+      "exit_code": 2,
+      "seconds": 13.59,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "bf5c87bf341796f2775d8c390a75390e90d43929a720557790b7053f664238c1",
+      "existing_record": true
+    },
+    {
+      "name": "t5-isa-mutant-vga-no-id",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "test-riscv-tests",
+        "MUTANT=vga-no-id"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:31:34.019579+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t5-isa-mutant-vga-no-id.log",
+      "exit_code": 2,
+      "seconds": 14.04,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "a7bd66494c208578ef4408083e259b76e557da0149665115300a268c5752a3d3",
+      "existing_record": true
+    },
+    {
+      "name": "t5-isa-mutant-uart-no-hold",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "test-riscv-tests",
+        "MUTANT=uart-no-hold"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:31:48.059647+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t5-isa-mutant-uart-no-hold.log",
+      "exit_code": 2,
+      "seconds": 14.18,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "8a784185f79660226fe922e39d4ff2ee729cda90f3a93ef0a3a426c9c8494ed5",
+      "existing_record": true
+    },
+    {
+      "name": "t5-isa-mutant-sra",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "test-riscv-tests",
+        "MUTANT=sra"
+      ],
+      "expected_failure": true,
+      "started_utc": "2026-12-14T13:32:02.235738+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t5-isa-mutant-sra.log",
+      "exit_code": 2,
+      "seconds": 14.42,
+      "verdict": "EXPECTED_FAILURE_CONFIRMED",
+      "sha256": "72f517bdfd45d98224dfbce780796e95f54da1e1581a8d7838ecdadc8a1aadcb",
+      "existing_record": true
+    },
+    {
+      "name": "t1-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "1-single-cycle",
+        "test-programs"
+      ],
+      "exit_code": 0,
+      "seconds": 5.87,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t1-test-programs.log",
+      "sha256": "278212fdde50e1736b98803028269760dec413d015b037c5278d8a91883220a5",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t1-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "1-single-cycle",
+        "check-rv32emu"
+      ],
+      "exit_code": 0,
+      "seconds": 6.62,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t1-check-rv32emu.log",
+      "sha256": "454ef51c26fba18ffb8577b6f65746db5b60e85c412c1ad5971f6076f30c0f1a",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t1-cosim-programs",
+      "command": [
+        "make",
+        "-C",
+        "1-single-cycle",
+        "cosim-programs"
+      ],
+      "exit_code": 0,
+      "seconds": 47.91,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t1-cosim-programs.log",
+      "sha256": "8944c377436027f51d530254ffc2f685b4ca54b598be128e6af30071d4ebcda1",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t1-check-uart",
+      "command": [
+        "make",
+        "-C",
+        "1-single-cycle",
+        "check-uart"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:33:13.304330+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t1-check-uart.log",
+      "exit_code": 0,
+      "seconds": 1.38,
+      "verdict": "PASS",
+      "sha256": "bdbdd172d949517678e27721324037520336a1eddd43e1f816c715213beb78aa",
+      "existing_record": true
+    },
+    {
+      "name": "t2-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "2-rv32im",
+        "test-programs"
+      ],
+      "exit_code": 0,
+      "seconds": 5.23,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t2-test-programs.log",
+      "sha256": "02b3e061a3d6ef5505540c2f342ffaf9ae326fb7002a1e450be1ddbf21e9b1b6",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t2-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "2-rv32im",
+        "check-rv32emu"
+      ],
+      "exit_code": 0,
+      "seconds": 5.77,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t2-check-rv32emu.log",
+      "sha256": "f4390b25137799615a3b50d0d5a62ed8bcede2af4a001dae35d4a1d315b16436",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t2-cosim-programs",
+      "command": [
+        "make",
+        "-C",
+        "2-rv32im",
+        "cosim-programs"
+      ],
+      "exit_code": 0,
+      "seconds": 51.44,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t2-cosim-programs.log",
+      "sha256": "7a5f7dc121240f0e5c2b12e697a58af23a6c833f02bb63595cadce4accc35989",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t2-check-uart",
+      "command": [
+        "make",
+        "-C",
+        "2-rv32im",
+        "check-uart"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:34:13.470156+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t2-check-uart.log",
+      "exit_code": 0,
+      "seconds": 1.35,
+      "verdict": "PASS",
+      "sha256": "a6c50ae9e815ec165c776ff15a7abe6a706130cdb85381d0fbe0cb419d6f8c1e",
+      "existing_record": true
+    },
+    {
+      "name": "t3-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "test-programs"
+      ],
+      "exit_code": 0,
+      "seconds": 6.03,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t3-test-programs.log",
+      "sha256": "f7f5be5898ad33d3b2c5a3fbccf8afdc53832f37e49729ebca019c668d6606f2",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t3-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "check-rv32emu"
+      ],
+      "exit_code": 0,
+      "seconds": 6.53,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t3-check-rv32emu.log",
+      "sha256": "605bc23c37ea04f1e3718678609881639e0c0558d5a0103998496492b5f795cf",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t3-cosim-programs",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "cosim-programs"
+      ],
+      "exit_code": 0,
+      "seconds": 50.3,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t3-cosim-programs.log",
+      "sha256": "3dcc680b9a17142c378e28776b0720f6024d11a1003c18dffcc262e825986feb",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t3-check-uart",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "check-uart"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:35:17.323533+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t3-check-uart.log",
+      "exit_code": 0,
+      "seconds": 1.37,
+      "verdict": "PASS",
+      "sha256": "6b876fbec95fef645a3097eba96d34d4ded5db4d9286df4a796c2c7275ad995d",
+      "existing_record": true
+    },
+    {
+      "name": "t4-stall-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "test-programs",
+        "VARIANT=Stall"
+      ],
+      "exit_code": 0,
+      "seconds": 12.17,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t4-stall-test-programs.log",
+      "sha256": "e4ff0bc892774e9fb5928550ed168ef46f71cd7830fda2e4f75fbdf522c476ce",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t4-stall-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "check-rv32emu",
+        "VARIANT=Stall"
+      ],
+      "exit_code": 0,
+      "seconds": 12.27,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t4-stall-check-rv32emu.log",
+      "sha256": "3bbaa0b58fa0d35c4980baab96b3d8e7c8a1c1fe0afa4644c0e6d790ca86e878",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t4-stall-cosim-programs",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "cosim-programs",
+        "VARIANT=Stall"
+      ],
+      "exit_code": 0,
+      "seconds": 55.19,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t4-stall-cosim-programs.log",
+      "sha256": "85fd08a90eb8aa6e55d95b81f68ed302be4e0bb5af54adc23338bddb3a07a3cd",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t4-stall-check-uart",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "check-uart",
+        "VARIANT=Stall"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:36:31.987372+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t4-stall-check-uart.log",
+      "exit_code": 0,
+      "seconds": 1.0,
+      "verdict": "PASS",
+      "sha256": "fb03a5a1dd7c8403812b847198e6c2c2eed011619966934f9b7bb35101bb5d06",
+      "existing_record": true
+    },
+    {
+      "name": "t4-forward-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "test-programs",
+        "VARIANT=Forward"
+      ],
+      "exit_code": 0,
+      "seconds": 8.82,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t4-forward-test-programs.log",
+      "sha256": "c1d822ef5ffeb95ef3c4c69f5096d70b80162ae4bedba616f371239bf17d1448",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t4-forward-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "check-rv32emu",
+        "VARIANT=Forward"
+      ],
+      "exit_code": 0,
+      "seconds": 9.1,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t4-forward-check-rv32emu.log",
+      "sha256": "8942ec8f0b0328be14976c50c069fcf5b9e7223afdcb367b7926d2f84115d98f",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t4-forward-cosim-programs",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "cosim-programs",
+        "VARIANT=Forward"
+      ],
+      "exit_code": 0,
+      "seconds": 57.7,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t4-forward-cosim-programs.log",
+      "sha256": "26c1bd8ef46c2ddde7052d81de1605a4357f947316c59638b7956712bf8c26c9",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t4-forward-check-uart",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "check-uart",
+        "VARIANT=Forward"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:37:33.986828+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t4-forward-check-uart.log",
+      "exit_code": 0,
+      "seconds": 0.97,
+      "verdict": "PASS",
+      "sha256": "2e5cbabf7e94a0216b35b00c6abda077c8b74ac9a4b138a43cc9c4f3ed024832",
+      "existing_record": true
+    },
+    {
+      "name": "t4-earlybranch-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "test-programs",
+        "VARIANT=EarlyBranch"
+      ],
+      "exit_code": 0,
+      "seconds": 10.05,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t4-earlybranch-test-programs.log",
+      "sha256": "30bbd54a533e48a42b38ca8bf644f776122543482de6575d11daaecd432b2acd",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t4-earlybranch-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "check-rv32emu",
+        "VARIANT=EarlyBranch"
+      ],
+      "exit_code": 0,
+      "seconds": 8.95,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t4-earlybranch-check-rv32emu.log",
+      "sha256": "bc3988df4a88e116e4899f91104661d16418cdbaa6d9b78e9a2c8969bd4e5296",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t4-earlybranch-cosim-programs",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "cosim-programs",
+        "VARIANT=EarlyBranch"
+      ],
+      "exit_code": 0,
+      "seconds": 49.49,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t4-earlybranch-cosim-programs.log",
+      "sha256": "099cac5103651ba3937f85ec652f0ea67389bf26f3b54aef4c0359f0ba1e9003",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t4-earlybranch-check-uart",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "check-uart",
+        "VARIANT=EarlyBranch"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:38:41.715304+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t4-earlybranch-check-uart.log",
+      "exit_code": 0,
+      "seconds": 0.99,
+      "verdict": "PASS",
+      "sha256": "7b1d63201a25a1e76c4fba2608b84a3b8cb12b28d423deb83243db8cc2e9103b",
+      "existing_record": true
+    },
+    {
+      "name": "t5-test-programs",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "test-programs"
+      ],
+      "exit_code": 0,
+      "seconds": 24.82,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t5-test-programs.log",
+      "sha256": "cf18f029536dfa323f6cf2dca5843e3b587c439e321e65028d98070f9be689aa",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t5-check-rv32emu",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "check-rv32emu"
+      ],
+      "exit_code": 0,
+      "seconds": 24.92,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t5-check-rv32emu.log",
+      "sha256": "9a60478632e4b8768ac34a9410b02468bf5c37fcb40824ba4cef961e3752bb9e",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t5-cosim-programs",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "cosim-programs"
+      ],
+      "exit_code": 0,
+      "seconds": 70.24,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/quiz-fixed-t5-cosim-programs.log",
+      "sha256": "33410f9f4f9a35b69316219a81d7b825da85729e15691df0311c13db14f7ce19",
+      "after_quiz_implementation": true,
+      "existing_record": true
+    },
+    {
+      "name": "t1-bench",
+      "command": [
+        "make",
+        "-C",
+        "1-single-cycle",
+        "bench"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:40:34.304567+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t1-bench.log",
+      "exit_code": 0,
+      "seconds": 4.07,
+      "verdict": "PASS",
+      "sha256": "b81993892f7e2b2b1c3c83cd8b1fcdf1cdd2c861d875874bf6316999641b5ce9",
+      "existing_record": true
+    },
+    {
+      "name": "t2-bench",
+      "command": [
+        "make",
+        "-C",
+        "2-rv32im",
+        "bench"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:40:38.378625+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t2-bench.log",
+      "exit_code": 0,
+      "seconds": 18.76,
+      "verdict": "PASS",
+      "sha256": "61ac298340d6ee2aee290d42af5454547b1d9da0c4c7c9718bef2bef7f61b116",
+      "existing_record": true
+    },
+    {
+      "name": "t3-bench",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "bench"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:40:57.144371+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t3-bench.log",
+      "exit_code": 0,
+      "seconds": 20.22,
+      "verdict": "PASS",
+      "sha256": "7683db258e1a8c099fc373c7214d5473d670df9a4673d2721d4a817a22c2ed1f",
+      "existing_record": true
+    },
+    {
+      "name": "t4-bench",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "bench"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:41:17.364070+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t4-bench.log",
+      "exit_code": 0,
+      "seconds": 27.78,
+      "verdict": "PASS",
+      "sha256": "3220fdf202ec68864796b06fe56a3c87cd2aacf7974da809dce4591408b42fd2",
+      "existing_record": true
+    },
+    {
+      "name": "t5-bench",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "bench"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:41:45.145907+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t5-bench.log",
+      "exit_code": 0,
+      "seconds": 96.8,
+      "verdict": "PASS",
+      "sha256": "bafda61566908ef7145baec9917aaad5d0f93a52bb4254e741a0a4a03793c91d",
+      "existing_record": true
+    },
+    {
+      "name": "t5-check-vga",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "check-vga"
+      ],
+      "expected_failure": false,
+      "started_utc": "2026-12-14T13:43:21.949807+00:00",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t5-check-vga.log",
+      "exit_code": 0,
+      "seconds": 14.69,
+      "verdict": "PASS",
+      "sha256": "cb59657693436d2562155952a346103c31f45e8dc11deb4e76d1707ab2054429",
+      "existing_record": true
+    },
+    {
+      "name": "t5-check-qr",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "check-qr"
+      ],
+      "exit_code": 0,
+      "seconds": 19.44,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t5-check-qr-with-uv.log",
+      "sha256": "20dc23e98978fd0b67d407740564d88af738363d9896bf314191f451989d42ec",
+      "retry_reason": "Use the already installed pinned uv on PATH",
+      "existing_record": true
+    },
+    {
+      "name": "t5-check-shell",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "check-shell"
+      ],
+      "exit_code": 0,
+      "seconds": 19.19,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/t5-check-shell-with-uv.log",
+      "sha256": "68bc4a8c274671fcacb91e1accb0b3551122081741b6966887c1d1221e87a86f",
+      "retry_reason": "Use the already installed pinned uv on PATH",
+      "existing_record": true
+    },
+    {
+      "name": "t3-act4",
+      "command": [
+        "make",
+        "-C",
+        "3-csr-trap",
+        "act4"
+      ],
+      "exit_code": 0,
+      "seconds": 51.08,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/native-z3-case-sensitive-t3-act4.log",
+      "sha256": "3af427ca563adaa88f7914d4046275e7bffb53b49a2d343524731b4b2b4d41a5",
+      "after_native_z3": true,
+      "existing_record": true
+    },
+    {
+      "name": "t4-act4-stall",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "act4",
+        "VARIANT=Stall"
+      ],
+      "exit_code": 0,
+      "seconds": 1.79,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/native-z3-case-sensitive-t4-act4-stall.log",
+      "sha256": "0501f16696ee8b3b24ad56502729653817548220560ef408dcd704e4d8dcbbb9",
+      "after_native_z3": true,
+      "existing_record": true
+    },
+    {
+      "name": "t4-act4-forward",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "act4",
+        "VARIANT=Forward"
+      ],
+      "exit_code": 0,
+      "seconds": 1.74,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/native-z3-case-sensitive-t4-act4-forward.log",
+      "sha256": "bb3e9d6d28b960832d79a88f5b0a28ff05da1d2298eb3a28a3064a256097299c",
+      "after_native_z3": true,
+      "existing_record": true
+    },
+    {
+      "name": "t4-act4-earlybranch",
+      "command": [
+        "make",
+        "-C",
+        "4-pipeline",
+        "act4",
+        "VARIANT=EarlyBranch"
+      ],
+      "exit_code": 0,
+      "seconds": 1.75,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/native-z3-case-sensitive-t4-act4-earlybranch.log",
+      "sha256": "a95b59730536b0a972a9af795593d99ebde2bbe5f93611302312526f16c891da",
+      "after_native_z3": true,
+      "existing_record": true
+    },
+    {
+      "name": "t5-act4",
+      "command": [
+        "make",
+        "-C",
+        "5-soc",
+        "act4"
+      ],
+      "exit_code": 0,
+      "seconds": 2.17,
+      "verdict": "PASS",
+      "log": "/Users/ggyy_0822/Desktop/ca2026-mycpu/build/validation/completion-20261214/native-z3-case-sensitive-t5-act4.log",
+      "sha256": "96287da653ce12aebf8ece3a1f2fae94d1ff628099beb69d0e5373b451feb851",
+      "after_native_z3": true,
+      "existing_record": true
+    }
+  ],
+  "existing_checks_summary": {
+    "PASS": 45,
+    "EXPECTED_FAILURE_CONFIRMED": 20
+  },
+  "format_only_change": {
+    "path": "4-pipeline/src/main/scala/mycpu/pipeline/WaitStates.scala",
+    "whitespace_removed_contents_equal": true
+  },
+  "bootcamp_patch": {
+    "path": "submission/bootcamp.patch",
+    "bytes": 7622,
+    "sha256": "28758fbe42cc1e21a6e9cc9fc3b9296d673d6e7e3bcdb83f09708975044a5be9"
+  },
+  "limitations": [
+    "Quiz cost score is 74.2/100 on T1; no claim of full performance points.",
+    "Full RTL suites, mutants and ACT4 are earlier unchanged-source records, not rerun in this preparation.",
+    "Large raw logs, retire logs and FST remain local build artifacts.",
+    "Review must be answered personally through unmodified make review."
+  ],
+  "patch_whitespace_attribute": {
+    "path": ".gitattributes",
+    "pattern": "submission/bootcamp.patch",
+    "value": "whitespace=-blank-at-eol",
+    "reason": "Preserve exact generated unified-diff context and payload; source checks unchanged."
+  }
+}
