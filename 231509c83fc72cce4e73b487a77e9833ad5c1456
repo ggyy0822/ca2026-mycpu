@@ -1,0 +1,58 @@
+{
+ "schema": 2,
+ "student": "VX6152014",
+ "email": "",
+ "head": "231509c83fc72cce4e73b487a77e9833ad5c1456",
+ "base": "cac8a96ce4a35c8754f85b6d3858fe428bfb78c3",
+ "upstream": "cac8a96ce4a35c8754f85b6d3858fe428bfb78c3",
+ "files": [
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/CPU.scala",
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/DataBus.scala",
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/Execute.scala",
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/InstructionDecode.scala",
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/InstructionFetch.scala",
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/MemoryAccess.scala",
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/WriteBack.scala",
+  "2-rv32im/src/main/scala/mycpu/rv32im/Decode.scala",
+  "2-rv32im/src/main/scala/mycpu/rv32im/Divider.scala",
+  "2-rv32im/src/main/scala/mycpu/rv32im/Execute.scala",
+  "2-rv32im/src/main/scala/mycpu/rv32im/Multiplier.scala",
+  "3-csr-trap/src/main/scala/mycpu/csrtrap/CPU.scala",
+  "3-csr-trap/src/main/scala/mycpu/csrtrap/Clint.scala",
+  "3-csr-trap/src/main/scala/mycpu/csrtrap/CsrFile.scala",
+  "4-pipeline/src/main/scala/mycpu/pipeline/CPU.scala",
+  "4-pipeline/src/main/scala/mycpu/pipeline/Fetch.scala",
+  "4-pipeline/src/main/scala/mycpu/pipeline/Hazard.scala",
+  "4-pipeline/src/main/scala/mycpu/pipeline/Stage.scala",
+  "4-pipeline/src/main/scala/mycpu/pipeline/WaitStates.scala",
+  "5-soc/src/main/scala/mycpu/soc/Axi4LiteChecker.scala",
+  "5-soc/src/main/scala/mycpu/soc/Axi4LiteMaster.scala",
+  "5-soc/src/main/scala/mycpu/soc/Axi4LiteSlave.scala",
+  "5-soc/src/main/scala/mycpu/soc/Axi4LiteXbar.scala",
+  "5-soc/src/main/scala/mycpu/soc/Vga.scala",
+  "software/programs/quiz-arith/routines.S",
+  "software/programs/quiz-enc/routines.S",
+  "software/programs/quiz-nn/routines.S",
+  "software/programs/quiz-sine/routines.S"
+ ],
+ "change_sha256": "cad45b21918fdee2834b0d3c49a64e41bd9eb7c31403e5fac021db264bbb4892",
+ "questions": [
+  {
+   "file": "5-soc/src/main/scala/mycpu/soc/Axi4LiteXbar.scala",
+   "line": 177,
+   "exercise": "5.2",
+   "quote": "  when(io.slave.ar.valid) {",
+   "prompt": "Give one input for which this line matters and the value it produces then. Which test or program of the task fails if the line is wrong, and how?",
+   "answer": "起初ar_kept=0，low先提出請求，slave端ARVALID=1且ARREADY=0時，下一拍會把ar_kept和ar_owner設為1，其中ar_owner=1代表low，所以即使high後來提出請求，也要維持low直到握手完成。若只在fire時更新，就可能讓high搶走尚未被接受的請求，改變等待中的位址，使InterconnectSpec的AR順序或payload穩定性檢查失敗。"
+  },
+  {
+   "file": "1-single-cycle/src/main/scala/mycpu/singlecycle/CPU.scala",
+   "line": 204,
+   "exercise": "1.10",
+   "quote": "      r.mem.bits.addr  := alu_result",
+   "prompt": "What does this line decide, and in which clock cycle does its value matter? Name a signal that reads it.",
+   "answer": "這行把alu_result算出的load／store有效位址填入r.mem.bits.addr，保留原始byte address。它是組合邏輯，在指令完成、io.retire.valid和r.mem.valid都為1的cycle才有意義，地址透過io.retire.bits.mem.bits.addr輸出，供模擬器記錄與檢查。"
+  }
+ ],
+ "answered_at": "2026-12-15T04:42:45+0800"
+}
