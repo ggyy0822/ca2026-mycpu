@@ -44,3 +44,10 @@ quiz-arith user     T1
 quiz-sine  user     T1
 quiz-nn    user     T1
 quiz-enc   user     T1
+report-irq privileged T3
+report-hazard user T4
+report-serial privileged T4
+report-device privileged T5
+report-count privileged T3
+report-count-late privileged T3
+report-div user T2
