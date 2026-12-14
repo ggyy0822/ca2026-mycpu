@@ -51,3 +51,4 @@ report-device privileged T5
 report-count privileged T3
 report-count-late privileged T3
 report-div user T2
+report-fetch user T4
