@@ -1,0 +1,377 @@
+[
+  {
+    "path": "build/reports/20261215/analyze-t2.py",
+    "bytes": 2675,
+    "sha256": "4ca423f1a7ddc4974f7bffb9a21461527b939a33e63eeb2773196a48bc1d99e4"
+  },
+  {
+    "path": "build/reports/20261215/build-custom-final.log",
+    "bytes": 2524,
+    "sha256": "e00e56601dfbf17194af676a8d03588660f3036476a78759398552a94714f063"
+  },
+  {
+    "path": "build/reports/20261215/build-custom-rv32i.log",
+    "bytes": 10868,
+    "sha256": "ea257748391d9a0ff9413434ea32ed7c66af553d29f4fff4a3a9c484e1ce0b44"
+  },
+  {
+    "path": "build/reports/20261215/build-custom.log",
+    "bytes": 8726,
+    "sha256": "89e09f33d20d991b42aa7be596e5c6ca1c55f9aa0c7a757c5c0e4be28fcb5fe7"
+  },
+  {
+    "path": "build/reports/20261215/capture-t2-q3.py",
+    "bytes": 846,
+    "sha256": "0c66a4bc62a015ecfff4746c471bcfd6382e6b02285a7633ebebb288a839d22d"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-count-late.dis",
+    "bytes": 84634,
+    "sha256": "59b143798a3ab9a974e03549340c76154ea67da750816d0395d1baaa2e6d1670"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-count-late.elf",
+    "bytes": 16020,
+    "sha256": "37cc0ed320a88b3076887518b0d255826e0442f1c31657ad35158ad930e1b58f"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-count.dis",
+    "bytes": 84597,
+    "sha256": "b5f8058471dfd1633e00afbfd9c87710f1cd5d4d3d698ef4bcda9a1553a3686d"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-count.elf",
+    "bytes": 15984,
+    "sha256": "9cecb2d438fe106e083ccff93127e94d4f52e68816361ff27b55e89cc251120e"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-device.dis",
+    "bytes": 80034,
+    "sha256": "2c8106d001b1ecb6339f77b1d785ccf53254d71365d58adfbfbbc64d1cd48276"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-device.elf",
+    "bytes": 14612,
+    "sha256": "fadf49cb751e2a71f6780d211c5bb9b7eb41f6231104216d97149d7a79adaa5f"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-div.dis",
+    "bytes": 79261,
+    "sha256": "3ba9496758dbfc2ff96196ad35b3cfde86290c176f03a09c8dde1bad551f436b"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-div.elf",
+    "bytes": 14528,
+    "sha256": "38c22d1453901e40ee351f047e8a38e77dc349ba2f8b26e0f68bba0bdd0af219"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-hazard.dis",
+    "bytes": 79067,
+    "sha256": "ad0ae638693fc75d0ae668533cf71ed73accf5da59e63d1285fc82580f5b6723"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-hazard.elf",
+    "bytes": 14532,
+    "sha256": "5c81ffd18621aece550d23300d82e9970d1e0b80540b160d000bbddc3c12dc4b"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-irq.dis",
+    "bytes": 90192,
+    "sha256": "00f467fab6a1a05c06c54048e7f84f4898644298f4726d6ee5b0aab61270af3e"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-irq.elf",
+    "bytes": 16068,
+    "sha256": "4480ea12860825ea5e75ff41e83ab305e81e8b6120fed8e32b712838e88c58a3"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-serial.dis",
+    "bytes": 78964,
+    "sha256": "0d47c137090478eeed3353897d99b37d0932e90e592c89c0aba3fb63ed4b8545"
+  },
+  {
+    "path": "build/reports/20261215/compile-rv32i/sw/mycpu/rv32i/report-serial.elf",
+    "bytes": 14576,
+    "sha256": "8bfff921d9e6225712b52902e2fc9a877f04f6b611f704a50e6b1a8c26669a48"
+  },
+  {
+    "path": "build/reports/20261215/extract-q3.py",
+    "bytes": 1273,
+    "sha256": "c946cb3d4e9b53eebbaa3c91e54ecb675ebf011f1a7ba53ebe7af4aa0f7af1aa"
+  },
+  {
+    "path": "build/reports/20261215/history.log",
+    "bytes": 54,
+    "sha256": "c1ec682faff04cc9518c90575944f86a61c36582e5c3926dc9716938ca5aa34e"
+  },
+  {
+    "path": "build/reports/20261215/install-wave-reader-pywellen.log",
+    "bytes": 185,
+    "sha256": "5ff2d2ded5f7fb0a54e01da3bb4b75508bc20532a9adb240a8f5e0b837d048d9"
+  },
+  {
+    "path": "build/reports/20261215/install-wave-reader.log",
+    "bytes": 279,
+    "sha256": "d48139ef7d995b14509a50015088047c64c61841fefa40a2d29caf624e7f31d3"
+  },
+  {
+    "path": "build/reports/20261215/run-t2.py",
+    "bytes": 1640,
+    "sha256": "24c38ecd713646bf560e10a8114262c395648f1491779a6a655f51afa23edd2f"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-count-late.dis",
+    "bytes": 82216,
+    "sha256": "e3da0d72d6094a7b72884e29a7bffb9d4c8c772e3c1f55d4b7fc3017cdd8739d"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-count-late.elf",
+    "bytes": 14588,
+    "sha256": "d5b266cc96377154cf03bd4bdf875ecab081312873e7605ab905a8d755ebec2c"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-count.dis",
+    "bytes": 82178,
+    "sha256": "308e6472f2f38c40bf3e4705ed294db17e81cd7c918192fd8a684fae5b9175c2"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-count.elf",
+    "bytes": 14584,
+    "sha256": "68495e92f35777747363281c2e1f1b7a2b7e791e131b66ffef2c76d63630c968"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-device.dis",
+    "bytes": 77269,
+    "sha256": "4f06836657bfc244efdaf2f12cb77aa6bf29e9b284e01f5818c65a63f22b076d"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-device.elf",
+    "bytes": 13784,
+    "sha256": "79490b85fa62a32af01c3bd1acdb2cb2912d924c78c721275ac438388ca30c8c"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-div.dis",
+    "bytes": 76801,
+    "sha256": "1ddd4d028dfb30aee15cf9579e4569eac2d4cade54ab5a1e7e73a4f3fac6d268"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-div.elf",
+    "bytes": 13732,
+    "sha256": "5836a614f568c47e247893981820ebf5459269bcb6a90798a0d88df973bbb033"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-hazard.dis",
+    "bytes": 76324,
+    "sha256": "b09270b2b010977975848b06da263ceb494784363487c604a0b7034a350669d0"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-hazard.elf",
+    "bytes": 13704,
+    "sha256": "0fa4fccd78e23dc6ffc902f0710c243410fbe64d96d093d224e06745c36249b7"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-irq.dis",
+    "bytes": 86645,
+    "sha256": "dffa78f5ad413a278e919082af36fbd8a672aa9fee040b421591cc8c2aa20317"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-irq.elf",
+    "bytes": 14856,
+    "sha256": "62f690f127110fad325410dbcd8c08f1132ccc30c8e4b808357224fe61c231c1"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-serial.dis",
+    "bytes": 76203,
+    "sha256": "361b5c23c685d2b550150a012bee8ed796777cd87d3b1857722e73ec88424a93"
+  },
+  {
+    "path": "build/reports/20261215/sw/mycpu/rv32im_zicsr/report-serial.elf",
+    "bytes": 13692,
+    "sha256": "b8d53ea33bffa1687e0c2105b633c8df46421573737831c5077adc0e4d024a6c"
+  },
+  {
+    "path": "build/reports/20261215/t1-q1-push-gate.log",
+    "bytes": 316,
+    "sha256": "bdc787f5378d051295026a38ba168182ce17548dc7aa6095e83346d02c461f00"
+  },
+  {
+    "path": "build/reports/20261215/t1-q2-push-gate.log",
+    "bytes": 313,
+    "sha256": "eddeffd10058e93be417bab712f17c78dbb276969a9fecfb45bfbf4c4b70922d"
+  },
+  {
+    "path": "build/reports/20261215/t2-analysis-run.log",
+    "bytes": 18001,
+    "sha256": "5d499eb40deea3532560ea729c2575d54d99461ba77cfeb33539b560ca3cf595"
+  },
+  {
+    "path": "build/reports/20261215/t2-analysis.json",
+    "bytes": 53906,
+    "sha256": "fb644bd62111cb77acac4a1b05ee23817c874b2a0e0781c217045cc90e4b02b4"
+  },
+  {
+    "path": "build/reports/20261215/t2-build-dhr-rv32i.log",
+    "bytes": 3522,
+    "sha256": "923094b881d0d1573d6392c24d1cbc117574090f2285f2f1e2aa0938c6f881ac"
+  },
+  {
+    "path": "build/reports/20261215/t2-build-dhr-rv32im.log",
+    "bytes": 3546,
+    "sha256": "bd1eb5ada704c96a7f6ff39b08bcea3457b08cd4d51a3af6edeb288d2378f311"
+  },
+  {
+    "path": "build/reports/20261215/t2-build-qr.log",
+    "bytes": 5808,
+    "sha256": "3d7f2f60cf372816a0c789880bde0fc196e5ddb90e2791cc6f8e5fbc70504595"
+  },
+  {
+    "path": "build/reports/20261215/t2-dhr-rv32i.log",
+    "bytes": 1267,
+    "sha256": "55b347b194fa0ac2065d8844f2bc9f946a5b24e8f653261c567350ea8c653642"
+  },
+  {
+    "path": "build/reports/20261215/t2-dhr-rv32i.retire",
+    "bytes": 80155595,
+    "sha256": "64edb8793849f7aa8fa9e0ab45119dc1f6f4da45fcb5f9d146419f3cf2d992bf"
+  },
+  {
+    "path": "build/reports/20261215/t2-dhr-rv32im.log",
+    "bytes": 1271,
+    "sha256": "6d96cacf391f3e15a8f8f1c3f06e6aa84dc92fe1c6aa1d24dddddbb4680704e2"
+  },
+  {
+    "path": "build/reports/20261215/t2-dhr-rv32im.retire",
+    "bytes": 79260906,
+    "sha256": "9522232a04649e078a736986ffe85f7fd4854bb0138bd7363a6ac91fe4db4614"
+  },
+  {
+    "path": "build/reports/20261215/t2-q3-cycles.csv",
+    "bytes": 1858,
+    "sha256": "f0e578f5114cbaff4f04de3c82d1585726887ef12ed2276d66b61345c747194e"
+  },
+  {
+    "path": "build/reports/20261215/t2-q3-selected.json",
+    "bytes": 141,
+    "sha256": "664d37466ff4756b531e1e186bb960558f6bf4dbaef2a9cf8f5e39d1422e80f8"
+  },
+  {
+    "path": "build/reports/20261215/t2-q3-waveform.log",
+    "bytes": 4019,
+    "sha256": "53238bdf58ff8db3e3fdd6d73785f446baa5d7ec839869710550050965b7a9ef"
+  },
+  {
+    "path": "build/reports/20261215/t2-q3.fst",
+    "bytes": 27559,
+    "sha256": "cda9c4278b3be0a5c5e0cfefe3b66584696bec2c12bd8b2d020e643a0e1aa80e"
+  },
+  {
+    "path": "build/reports/20261215/t2-q3.obs",
+    "bytes": 15440,
+    "sha256": "e3d61313f1f977ef041f33ed9276c992501b63276a3e9f504a6365721abde05d"
+  },
+  {
+    "path": "build/reports/20261215/t2-qr-34.log",
+    "bytes": 3716,
+    "sha256": "0d5d21eba386615d4268b9e811a59153caaa7a578497c7c8624dfc73552888d9"
+  },
+  {
+    "path": "build/reports/20261215/t2-qr-34.retire",
+    "bytes": 195645431,
+    "sha256": "32c3c7eb3ee7451a73686cc1f40fbdb69bf9d4d5072f9adfc748c3360cbfca6f"
+  },
+  {
+    "path": "build/reports/20261215/t2-qr-66.log",
+    "bytes": 3536,
+    "sha256": "ee1d9f601bba9852193341b54261d9e2421768bafc47acedd8789254bf742645"
+  },
+  {
+    "path": "build/reports/20261215/t2-qr-divisions.json",
+    "bytes": 1516921,
+    "sha256": "a5f5eedbe50a88f0f1a5c2ddd7130161895e9be97c0e9c23ecbced16ac4e1304"
+  },
+  {
+    "path": "build/reports/20261215/t2-results.json",
+    "bytes": 4648,
+    "sha256": "2c806db95ff026e1c3a80e2b1040b275f4f2a0544ea5ee1b5f825a61ab9da58d"
+  },
+  {
+    "path": "build/reports/20261215/t2-runner.log",
+    "bytes": 356,
+    "sha256": "ee5b5f46469a855eba570ca1ead6c460a4900188c4bb305665dbba4c27937c7a"
+  },
+  {
+    "path": "build/reports/20261215/t2-special-34.log",
+    "bytes": 721,
+    "sha256": "f7e5e75a24c0dd7729fb8441aa9f55d102c1a592b3d33e1f18378f12754433ef"
+  },
+  {
+    "path": "build/reports/20261215/t2-special-34.retire",
+    "bytes": 181251,
+    "sha256": "13775996d5b345298133ee47f7f5e31ddac28599973312e9eb405b93cfc064d9"
+  },
+  {
+    "path": "build/reports/20261215/t2-special-66.log",
+    "bytes": 727,
+    "sha256": "c6b6f75e5f93639803c23301482a64dc29459f3f89f0ce11b52a40bc1b0af5c7"
+  },
+  {
+    "path": "build/reports/20261215/t2-special-66.retire",
+    "bytes": 181251,
+    "sha256": "5067ef723cfe28de502b4ff7fcb1edd6d547e4cee7631ae8308fc30229e5ea18"
+  },
+  {
+    "path": "build/reports/20261215/t2q1/sw/mycpu/rv32im/qrcode.dis",
+    "bytes": 131446,
+    "sha256": "8367d73b3b7b056ccaeab68242cd51277f67b10d59418d60051d2585744ec7bb"
+  },
+  {
+    "path": "build/reports/20261215/t2q1/sw/mycpu/rv32im/qrcode.elf",
+    "bytes": 19480,
+    "sha256": "751ab3845bc9f75bf2e759cfd7a3be8c6dd7e6673ebc90dc05f328c0aafce501"
+  },
+  {
+    "path": "build/reports/20261215/t2q1/sw/mycpu/rv32im/report-div.dis",
+    "bytes": 69864,
+    "sha256": "cfc1ac991ae1d2f6b0c8549c83372f7b73b0c9bf401956d0a434e4ee30bfacb8"
+  },
+  {
+    "path": "build/reports/20261215/t2q1/sw/mycpu/rv32im/report-div.elf",
+    "bytes": 13484,
+    "sha256": "b4f56c6f6dbfd5b42c01e3def3e5109fe978a5dfb3beefa334a63a2c42b69c46"
+  },
+  {
+    "path": "build/reports/20261215/t2q2/sw/mycpu/rv32i/dhrystone.dis",
+    "bytes": 107540,
+    "sha256": "2b9b1afc14e9e83a3f2acddd5d1eaf4ad242eee9260bbdce02c9ce4273e3bbb5"
+  },
+  {
+    "path": "build/reports/20261215/t2q2/sw/mycpu/rv32i/dhrystone.elf",
+    "bytes": 18192,
+    "sha256": "3e6260d8e0690379c5a86725ef2c288af79d4c17ab16df00f68b015ca00ca378"
+  },
+  {
+    "path": "build/reports/20261215/t2q2/sw/mycpu/rv32im/dhrystone.dis",
+    "bytes": 99153,
+    "sha256": "f02da662c375471e3cb9a9000b2b7c4a3d81ebd1320bc921977dc05e36a09783"
+  },
+  {
+    "path": "build/reports/20261215/t2q2/sw/mycpu/rv32im/dhrystone.elf",
+    "bytes": 17236,
+    "sha256": "c42f94b40c6cc2bddd30b64920f095dc19d37b6fb0eb51c5f6dec2ec90e9211d"
+  },
+  {
+    "path": "build/reports/20261215/t3-q2-push-gate.log",
+    "bytes": 316,
+    "sha256": "5e4048e3c8bb349127e5428b018354da1df1d5c2da776b257313a49615c10b92"
+  },
+  {
+    "path": "build/reports/20261215/t4-q1-push-gate.log",
+    "bytes": 318,
+    "sha256": "682182edf6825bd3c05ed64786f2ea394dcf8205e568c1265a8a416ed7c0ad2b"
+  },
+  {
+    "path": "build/reports/20261215/t5-q2-push-gate.log",
+    "bytes": 312,
+    "sha256": "1ab1b4e5659d62a160407ac4407853c222cb71696f75b7e9a2de83650b139fc1"
+  }
+]
