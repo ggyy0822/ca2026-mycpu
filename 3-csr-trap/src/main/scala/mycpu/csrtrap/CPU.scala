@@ -152,8 +152,9 @@ class CPU(
   // started for it in the execute stage, and a division in progress for it is abandoned. The
   // divider's handshake and its `kill` are defined in `Divider` (T2), whose paragraph on
   // combinational paths says what `kill` may depend on (handout §T3.3).
-  ?
-
+  take_interrupt   := active && csr.io.irq.valid && !wfi_waiting
+  execute.io.valid := fetched && !take_interrupt
+  execute.io.kill  := take_interrupt
   // ---- CSR instructions: presented in the cycle in which they execute (they never wait)
   val cmd = csr.io.csr.cmd
   cmd.valid   := fetched && sys.csr && !take_interrupt
@@ -192,8 +193,12 @@ class CPU(
   // of this class: whether the WFI at the pc has already waited, and the `mip` its record shows.
   // `csr.io.irq.wake` says that an enabled interrupt is pending (`InterruptRequest`; Privileged
   // spec §3.3.3, "Wait for Interrupt"; handout §T3.3).
-  ?
-
+  completes := fetched && !take_interrupt && execute.io.done && memory.io.done && (!sys.wfi || csr.io.irq.wake)
+  when(fetched && sys.wfi && !take_interrupt && !csr.io.irq.wake && !wfi_waiting) {
+    wfi_waiting := true.B
+    wfi_mip     := csr.io.mip
+  }
+  when(completes || take_interrupt) { wfi_waiting := false.B }
   // [CA26: Exercise 3.7] Traps and commit: what an instruction that traps leaves undone
   // Contract: `trap` and `commit` as their comments above say, and `memory.io.enable`, the data
   // port's permission to act for the instruction. An interrupt wins over everything the
@@ -201,8 +206,9 @@ class CPU(
   // lists the effects that must not happen. Every effect below is gated by `commit` or `trap`
   // alone, and `MemoryAccess` explains why a request on the data port is an effect in itself
   // (`CsrFile` for the contract of its ports; handout §T3.2).
-  ?
-
+  trap             := take_interrupt || (completes && exception.valid)
+  commit           := completes && !exception.valid && !take_interrupt
+  memory.io.enable := fetched && !take_interrupt && !fetch.io.fetch_fault && d.legal && !execute.io.target_misaligned
   csr.io.trap.interrupt := take_interrupt
   csr.io.trap.exception := trap && !take_interrupt
   csr.io.trap.cause     := exception.bits.cause
@@ -304,7 +310,17 @@ object CPU {
     // exception priority"); T3-02 fixes the order of the two memory causes. `c` has what the
     // stages found, with the target of a jump or branch and the address of an access
     // (`ExceptionCauses`; handout §T3.2).
-    ?
+    val choices = Seq(
+      c.fetch_fault       -> RaisedException(Trap.InstAccessFault.U, c.pc),
+      c.illegal           -> RaisedException(Trap.Illegal.U, c.inst),
+      c.ebreak            -> RaisedException(Trap.Breakpoint.U, c.pc),
+      c.target_misaligned -> RaisedException(Trap.InstMisaligned.U, c.target),
+      c.ecall             -> RaisedException(Trap.EcallM.U, 0.U),
+      c.misaligned        -> RaisedException(Mux(c.store, Trap.StoreMisaligned.U, Trap.LoadMisaligned.U), c.addr),
+      c.fault             -> RaisedException(Mux(c.store, Trap.StoreAccess.U, Trap.LoadAccessFault.U), c.addr)
+    )
+    exception.valid := choices.map(_._1).reduce(_ || _)
+    exception.bits  := PriorityMux(choices :+ (true.B -> RaisedException(0.U, 0.U)))
     exception
   }
 }
