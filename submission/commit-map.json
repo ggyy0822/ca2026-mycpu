@@ -1,0 +1,42 @@
+{
+  "reason": "Two commit messages replace waveforms with signal traces; all six commit trees are unchanged. Original prediction and trace provenance is preserved.",
+  "unchanged_prediction_commit": "ece3241",
+  "commits": [
+    {
+      "old": "618ee3dd71ea3e99f0a0626b66e1b970a936d016",
+      "new": "bf1a6ab08aed00a2b5582f7f36e6d15f8e3803f6",
+      "tree_unchanged": true,
+      "message_changed": true
+    },
+    {
+      "old": "d7be1d8ed256cf78a0e61847c8dbd4efeecbb61d",
+      "new": "d0a5e5255e72e49ea702ea3aac986739536f2c95",
+      "tree_unchanged": true,
+      "message_changed": false
+    },
+    {
+      "old": "c401c3a0c825049e6ae347943e412e9e36d536e7",
+      "new": "8bf8cdd2baf2853dc6b12bb623fc9dfc42653770",
+      "tree_unchanged": true,
+      "message_changed": false
+    },
+    {
+      "old": "24c7d47a170f341973866b479eb27b908e5a1415",
+      "new": "9a46db9052eb2e2bdb66f40d653aa91d3398bc16",
+      "tree_unchanged": true,
+      "message_changed": true
+    },
+    {
+      "old": "66813538bb20846d7d15d66c9506b795a31799f9",
+      "new": "ec8f42e0d7f280ae65c5f560cc4267a6cf455d50",
+      "tree_unchanged": true,
+      "message_changed": false
+    },
+    {
+      "old": "231509c83fc72cce4e73b487a77e9833ad5c1456",
+      "new": "69f9382cf4f32891aa913314d7ca117ea09b079a",
+      "tree_unchanged": true,
+      "message_changed": false
+    }
+  ]
+}

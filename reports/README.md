@@ -20,11 +20,12 @@
 - `618ee3d`：T2初次量測報告與證據；這兩個提交經本人明確授權後推送。
 - `d7be1d8`：由首次UART與baseline數出的補充數值預測，先push才跑42、T4 wait3/2、T5 RAM_WAIT3。
 - `c401c3a`：定位T4誤差後的新fetch-depth假說與report-fetch，先push才跑128-NOP診斷。
-- 其後提交：其餘量測與報告。所有原預測不改寫，也未改時間戳或變造remote refs。
+- 其後提交：其餘量測與報告。原預測內容與量測 stamp 均保留；其後訊息修正造成的 SHA 變化見 [提交對照](../submission/commit-map.md)。
 
 所有推送均為本人fork `https://github.com/ggyy0822/ca2026-mycpu.git` 的 `main`，保留正常hooks與Change-Id chain。
-先前未提交的Scala、quiz組合語言、QR修正、AGENTS.md刪除等工作樹變更**沒有包含在這批提交中**。
-本輪也沒有改動這些既有變更，diff與上一輪保存的final-source-diff.patch逐byte相同。
+上述段落記錄量測當時的推送順序。其後工具與 RTL／quiz 已正式提交、推送，
+目前程式基準為 `69f9382`，本人 review 與 [main CI](https://github.com/ggyy0822/ca2026-mycpu/actions/runs/49533936002) 均通過。
+`AGENTS.md` 沒有刪除。舊證據中的 SHA 不改寫，以 [提交對照](../submission/commit-map.md) 查找現行歷史。
 
 ## 預測比較與限制
 
@@ -45,17 +46,18 @@
 - 分析程式：[tools](tools/)，從repo root執行；不改寫notes。FST reader固定pywellen0.25.7，只裝於build。
 - macOS模型使用Homebrew lz4的CPATH/LIBRARY_PATH；首次sbt cache權限錯誤保留為sandbox-failure log，後續以必要權限重跑。
 
-實測使用工作樹中既有RTL／quiz修正，stamp如實帶`+`。因你要求本批不提交那些來源，
-**單獨checkout這些報告commit無法重建已修正模型**；來源diff只在本機build保存，未推送。
-既有full make test/lint紀錄仍保留；本輪針對報告實驗檢查輸出、exit code、counter與波形，未重跑全部RTL測試。
+實測當時使用工作樹中 RTL／quiz 修正，stamp 如實帶 `+`；這些來源後來已提交於 `69f9382`。
+歷史報告提交本身仍不是完整的已修正模型來源快照，應配合正式程式基準及來源 manifest 重建。
+原始 stamp 不改寫。既有 full make test/lint、mutant 與 ACT4 紀錄沿用，不宣稱本次全部重新執行。
+一般附件與原始證據可用 `python3 submission/package.py` 封裝；輸出見 `build/submission/20261215/`。
 
 ## 需要本人處理
 
 1. 親自理解與核對所有推導，特別是保留的錯誤預測及修正理由，準備現場答辯。
 2. 向老師確認T5 Q1第一次量測前缺預測的採認方式；T3 Q2原粗估的限制也已明列，不能聲稱原先有精確預測。
-3. 正式提交既有Scala／quiz修改時，親自在終端機 `make review`，以自己的話回答，再提交與推送。
-   本輪沒有代答或偽造review note；現場答辯依課程規定離線、無助理或筆記。
-4. 核對Git身分；本機自動使用「林竣堂 <ggyy_0822@MacBook-Air-3.local>」。如需學校/GitHub email，設定未來提交的repo user.name/user.email。
-   不要在量測後任意amend預測commit，否則會破壞已記錄的預測來源與時間證據。
-5. 在fork Actions啟用並檢查workflow；目前推送不含既有RTL解答，須在完成本人review與正式程式提交後確認完整CI。
-6. 依課程handout指定入口繳交報告；repo README未提供實際繳交入口，本輪沒有代為繳交或聯絡教師。
+3. 每任務依 handout 建立正式 HackMD，確認至少兩個 exercise 有本人可解釋的波形或 retire-log 摘錄。
+   ZIP 內的本機資料需上傳到課程允許的位置，確認讀者可存取；目前未代為送出或聯絡教師。
+4. 本人已選擇沿用現有 Git 身分，重新 review、Actions 啟用與 CI 驗證均完成。
+   現場答辯仍依課程規定離線、無助理或筆記完成。
+5. Bootcamp patch 已附，但 notebook 的完成與執行狀態仍需本人確認。
+6. 確認課程實際繳交入口、期限及附件大小限制；原始波形包較大，可依允許方式另附。

@@ -1,11 +1,11 @@
 {
   "prepared_at": "2026-12-15T04:32:43.722730+08:00",
-  "base_before_submission": "24c7d47a170f341973866b479eb27b908e5a1415",
-  "tooling_commit": "66813538bb20846d7d15d66c9506b795a31799f9",
-  "review_status": "PENDING_PERSONAL_ANSWERS",
-  "remote_push_status": "LOCAL_PREPARATION_ONLY",
+  "base_before_submission": "9a46db9052eb2e2bdb66f40d653aa91d3398bc16",
+  "tooling_commit": "ec8f42e0d7f280ae65c5f560cc4267a6cf455d50",
+  "review_status": "PERSONALLY_COMPLETED_AND_VERIFIED_LOCAL_AND_CI",
+  "remote_push_status": "MAIN_AND_CI_BRANCH_PUSHED_CI_SUCCESS",
   "excluded": [
-    "AGENTS.md deletion"
+    "AGENTS.md deletion (restored; no deletion committed)"
   ],
   "files": [
     {
@@ -1647,13 +1647,44 @@
   "limitations": [
     "Quiz cost score is 74.2/100 on T1; no claim of full performance points.",
     "Full RTL suites, mutants and ACT4 are earlier unchanged-source records, not rerun in this preparation.",
-    "Large raw logs, retire logs and FST remain local build artifacts.",
-    "Review must be answered personally through unmodified make review."
+    "Raw artifacts remain stamped with their original run provenance; see commit-map.json after the message-only rebase.",
+    "Review was entered personally; future rewritten graded commits require the course review check again.",
+    "Formal HackMD submission, personal explanations and notebook execution are not confirmed by CI."
   ],
   "patch_whitespace_attribute": {
     "path": ".gitattributes",
     "pattern": "submission/bootcamp.patch",
     "value": "whitespace=-blank-at-eol",
     "reason": "Preserve exact generated unified-diff context and payload; source checks unchanged."
+  },
+  "status_updated_on": "2026-12-15 Asia/Taipei",
+  "base_before_submission_original": "24c7d47a170f341973866b479eb27b908e5a1415",
+  "tooling_commit_original": "66813538bb20846d7d15d66c9506b795a31799f9",
+  "implementation_commit": "69f9382cf4f32891aa913314d7ca117ea09b079a",
+  "review_note_ref": "c447beb7688a11f341c51cde572daa9074a43b7f",
+  "ci": {
+    "main": {
+      "run_id": 49533936002,
+      "conclusion": "success",
+      "url": "https://github.com/ggyy0822/ca2026-mycpu/actions/runs/49533936002"
+    },
+    "temporary_branch": {
+      "run_id": 49533935929,
+      "conclusion": "success"
+    },
+    "jobs": {
+      "review": "success",
+      "history": "success",
+      "hook tools": "success",
+      "check-blanks": "skipped",
+      "ci": "success"
+    }
+  },
+  "commit_mapping": "submission/commit-map.json",
+  "packaging": {
+    "command": "python3 submission/package.py",
+    "output": "build/submission/20261215/",
+    "raw_evidence_source": "reports/evidence/artifact-manifest.json",
+    "submitted_to_course": false
   }
 }
