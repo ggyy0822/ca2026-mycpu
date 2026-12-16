@@ -62,8 +62,8 @@
    "exercise": "4.8",
    "quote": "    expected_pc := io.redirect.bits",
    "prompt": "Why is it written this way and not in a similar way (another operator, width, condition or order)? What would go wrong with the other one?",
-   "answer": "expected_pc 記錄下一個會被保留的取指回應所對應的 PC，並填入 queue.io.enq.bits.pc。Redirect 發生時，舊路徑的 queue 會清空，已接受但尚未回來的回應則由 dropping 計數並丟棄，因此必須把 expected_pc 改成 io.redirect.bits，讓新路徑第一條指令標上正確的目標地址。若只維持舊值或加四，新指令就會配上錯誤的 PC；若直接使用請求端的 pc，它可能因預取而已經前進，與目前回應不一致。這個暫存器在 redirect 的時脈邊緣更新，之後每保留一個回應才加"
+   "answer": "expected_pc 記錄下一個會被保留的取指回應所對應的 PC，並填入 queue.io.enq.bits.pc。Redirect 發生時，舊路徑的 queue 會清空，已接受但尚未回來的回應則由 dropping 計數並丟棄，因此必須把 expected_pc 改成 io.redirect.bits，讓新路徑第一條指令標上正確的目標地址。若只維持舊值或加四，新指令就會配上錯誤的 PC；若直接使用請求端的 pc，它可能因預取而已經前進，與目前回應不一致。這個暫存器在 redirect 的時脈邊緣更新，之後每保留一個回應才加四"
   }
  ],
- "answered_at": "2026-12-16T20:17:54+0800"
+ "answered_at": "2026-12-16T20:24:23+0800"
 }
