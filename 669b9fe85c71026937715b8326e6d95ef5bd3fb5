@@ -54,7 +54,7 @@
    "exercise": "3.5",
    "quote": "      value := Cat(value(63, 32), wdata)",
    "prompt": "Why is it written this way and not in a similar way (another operator, width, condition or order)? What would go wrong with the other one?",
-   "answer": "起初ar_kept=0，low先提出請求，slave端ARVALID=1且ARREADY=0時，下一拍會把ar_kept和ar_owner設為1，其中ar_owner=1代表low，所以即使high後來提出請求，也要維持low直到握手完成。若只在fire時更新，就可能讓high搶走尚未被接受的請求，改變等待中的位址，使InterconnectSpec的AR順序或payload穩定性檢查失敗"
+   "answer": "value 是 64 位元 counter，而 wdata 是 32 位元 CSR 寫入資料。寫入低半部時，Cat(value(63, 32), wdata) 保留原本的高 32 位元，將低 32 位元換成 wdata，並在時脈邊緣更新。若直接指定 value := wdata，高半部會被補零；若交換 Cat 的參數，資料就會放到錯誤的位置。這個寫入分支也優先於自動加一，因此同一拍符合計數條件時，仍只採用寫入結果。CounterSpec 寫入 mcycle=100 後立即檢查值為 100，下一拍才變成 101，用來驗證寫入會取代該拍的加一"
   },
   {
    "file": "4-pipeline/src/main/scala/mycpu/pipeline/Fetch.scala",
@@ -62,8 +62,8 @@
    "exercise": "4.8",
    "quote": "    expected_pc := io.redirect.bits",
    "prompt": "Why is it written this way and not in a similar way (another operator, width, condition or order)? What would go wrong with the other one?",
-   "answer": "這行把alu_result算出的load／store有效位址填入r.mem.bits.addr，保留原始byte address。它是組合邏輯，在指令完成、io.retire.valid和r.mem.valid都為1的cycle才有意義，地址透過io.retire.bits.mem.bits.addr輸出，供模擬器記錄與檢查"
+   "answer": "expected_pc 記錄下一個會被保留的取指回應所對應的 PC，並填入 queue.io.enq.bits.pc。Redirect 發生時，舊路徑的 queue 會清空，已接受但尚未回來的回應則由 dropping 計數並丟棄，因此必須把 expected_pc 改成 io.redirect.bits，讓新路徑第一條指令標上正確的目標地址。若只維持舊值或加四，新指令就會配上錯誤的 PC；若直接使用請求端的 pc，它可能因預取而已經前進，與目前回應不一致。這個暫存器在 redirect 的時脈邊緣更新，之後每保留一個回應才加"
   }
  ],
- "answered_at": "2026-12-16T20:11:04+0800"
+ "answered_at": "2026-12-16T20:17:54+0800"
 }
