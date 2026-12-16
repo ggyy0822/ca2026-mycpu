@@ -7,6 +7,31 @@ steps.
 
 ## Host tools
 
+### History reports possessives or `Rechained` as spelling errors
+
+The history job runs Ubuntu 24.04 with `aspell-en` 2020.12.07. Homebrew can
+install a newer English dictionary whose word list differs. To reproduce the
+CI dictionary locally without replacing the installed dictionary, run:
+
+```shell
+scripts/with-ci-aspell make repo
+scripts/with-ci-aspell make grade GRADE_ARGS="--out build/grade-manual"
+```
+
+The first invocation downloads the official GNU dictionary, verifies its pinned
+SHA-256 and builds it under `build/ci-aspell`. Later invocations use that cache.
+The installed Aspell executable still performs the checks; this changes only
+its dictionary directory. No words are added to `scripts/aspell-pws`.
+
+`scripts/chain.sh rechain` also writes `Rechained: yes` as provenance. `make hooks`
+registers `Rechained` through the message hook's existing Git-trailer support,
+and the history job registers the same key before running the unchanged trusted
+checker. This retains the trailer while keeping it out of English prose checks.
+Normal body text, unknown trailer names and the Change-Id chain remain checked.
+In an existing clone, run `make hooks` once to register the key.
+
+Package reference: <https://packages.ubuntu.com/noble/aspell-en>.
+
 ### `java       FAIL: ...: JDK 11 or newer is required`
 
 `make check-deps` read a major version below 11 from `java -version`. Install JDK 17 and make

@@ -83,6 +83,8 @@ jobs:
           persist-credentials: false
       - run: env -u CHAIN_BASE -u CHAIN_TOOL -u CHAIN_EXEMPT CC=/usr/bin/cc bash .trusted/scripts/chain.sh verify # needs-history
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq aspell aspell-en # ci-only
+      # Register the provenance trailer emitted by chain.sh, as make hooks does locally.
+      - run: git config trailer.rechained.key Rechained # needs-history
       - run: bash .trusted/scripts/commitlog.sh # needs-history
 
   review:

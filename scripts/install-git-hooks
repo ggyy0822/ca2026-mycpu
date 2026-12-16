@@ -85,6 +85,9 @@ case "$mode" in
     done
     # A plain git pull would merge upstream commits; the history must stay linear.
     git config pull.rebase true
+    # chain.sh writes this provenance trailer. Let the existing message checker
+    # treat it as metadata, like Change-Id, rather than as English prose.
+    git config trailer.rechained.key Rechained
     if [ "$problems" -eq 0 ]; then
       touch "$HOOKS_DIR/applied" || exit 1
       echo "Git hooks are installed successfully."

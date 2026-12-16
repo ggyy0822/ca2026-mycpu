@@ -87,6 +87,49 @@ class HookTest(unittest.TestCase):
 
 
 class MessageRulesTest(HookTest):
+    def strict_speller(self, r):
+        """Exercise trailer parsing even on a host without an English dictionary."""
+        tools = os.path.join(r.dir, "test-tools")
+        os.makedirs(tools)
+        path = os.path.join(tools, "aspell")
+        with open(path, "w") as f:
+            f.write("""#!/usr/bin/env python3
+import re
+import sys
+if sys.argv[1:] == ["dump", "dicts"]:
+    print("en")
+else:
+    for word in re.findall(r"[A-Za-z]+", sys.stdin.read()):
+        if word in {"Rechained", "Rechaind", "qzxwvv"}:
+            print(word)
+""")
+        os.chmod(path, 0o755)
+        r.env["PATH"] = tools + os.pathsep + r.env["PATH"]
+
+    def test_rechain_trailer_is_registered_and_preserved(self):
+        r = self.repo()
+        self.strict_speller(r)
+        self.assertEqual(r.git("config", "--get", "trailer.rechained.key").stdout.strip(), "Rechained")
+        c = r.commit(GOOD + "\nRechained: yes\n")
+        self.assertEqual(c.returncode, 0, c.stdout + c.stderr)
+        self.assertIn("Rechained: yes", r.message())
+        self.assertEqual(r.run("scripts/commit-msg.hook", "--stored", "HEAD").returncode, 0)
+        self.assertEqual(r.run("scripts/chain.sh", "verify").returncode, 0)
+
+    def test_rechain_trailer_does_not_hide_body_typos(self):
+        r = self.repo()
+        self.strict_speller(r)
+        c = r.commit(GOOD + "\nThe qzxwvv text is wrong.\n\nRechained: yes\n")
+        self.assertNotEqual(c.returncode, 0)
+        self.assertIn("qzxwvv", c.stdout + c.stderr)
+
+    def test_only_the_registered_trailer_is_exempt(self):
+        r = self.repo()
+        self.strict_speller(r)
+        c = r.commit(GOOD + "\nRechaind: yes\n")
+        self.assertNotEqual(c.returncode, 0)
+        self.assertIn("Rechaind", c.stdout + c.stderr)
+
     def test_a_good_message_is_stamped(self):
         r = self.repo()
         c = r.commit(GOOD)
