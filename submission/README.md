@@ -18,7 +18,7 @@
 | 新測試 | VGA邊界/pixel alignment/swap回歸；QR文字生成header編譯後byte-for-byte比較 |
 | 工具 | notebook scanner辨識literal/comment，僅精確匹配原始未呼叫MyClass示例；QR_TEXT改用固定三位octal escape |
 
-`AGENTS.md` 已恢復且與已推送版本相同；沒有提交刪除。原測試預期、golden images、ACT4測試數與review規則未修改。
+`AGENTS.md` 與已推送版本相同原測試預期、golden images、ACT4測試數與review規則未修改。
 
 ## 測試紀錄的解讀
 
